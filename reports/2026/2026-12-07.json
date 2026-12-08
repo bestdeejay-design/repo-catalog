@@ -1,0 +1,713 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-08T17:15:03.603218+03:00",
+ "window": {
+  "start": "2026-12-07T00:00:00+03:00",
+  "end": "2026-12-08T00:00:00+03:00"
+ },
+ "coverage": {
+  "owners": [
+   "bestdeejay-design",
+   "lovii-tech",
+   "axiiom-ru",
+   "lovii-ru",
+   "rucorp"
+  ],
+  "repos_total": 168,
+  "repos_archived": 5,
+  "projects": 12,
+  "tasks_total": 270
+ },
+ "summary": {
+  "added": 0,
+  "done": 0,
+  "in_progress": 6,
+  "commits": 42,
+  "repos_active": 6,
+  "issues_new": 0,
+  "issues_closed": 0,
+  "pr_open": 1,
+  "pr_merged": 1,
+  "attention": 6
+ },
+ "boards": [
+  {
+   "owner": "bestdeejay-design",
+   "number": 1,
+   "title": "Fonotext — центр задач",
+   "url": "https://github.com/users/bestdeejay-design/projects/1",
+   "total": 93,
+   "todo": 29,
+   "unset": 0,
+   "wip": 0,
+   "done": 64,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "lovii-tech",
+   "number": 1,
+   "title": "LOVII Audit — Канбан",
+   "url": "https://github.com/orgs/lovii-tech/projects/1",
+   "total": 51,
+   "todo": 49,
+   "unset": 0,
+   "wip": 1,
+   "done": 1,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 3,
+   "title": "Alien Cosmic — задачи",
+   "url": "https://github.com/users/bestdeejay-design/projects/3",
+   "total": 27,
+   "todo": 17,
+   "unset": 5,
+   "wip": 5,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 4,
+   "title": "Dajet UI — единая нативная база (macOS 27)",
+   "url": "https://github.com/users/bestdeejay-design/projects/4",
+   "total": 26,
+   "todo": 24,
+   "unset": 0,
+   "wip": 0,
+   "done": 2,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 12,
+   "title": "BRIIX — доска координатора",
+   "url": "https://github.com/users/bestdeejay-design/projects/12",
+   "total": 22,
+   "todo": 16,
+   "unset": 0,
+   "wip": 0,
+   "done": 6,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 8,
+   "title": "APPS",
+   "url": "https://github.com/users/bestdeejay-design/projects/8",
+   "total": 16,
+   "todo": 16,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 10,
+   "title": "AI-платформа",
+   "url": "https://github.com/users/bestdeejay-design/projects/10",
+   "total": 15,
+   "todo": 15,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 11,
+   "title": "INFRA — журнал изменений",
+   "url": "https://github.com/users/bestdeejay-design/projects/11",
+   "total": 11,
+   "todo": 10,
+   "unset": 0,
+   "wip": 0,
+   "done": 1,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 7,
+   "title": "tgbots Контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/7",
+   "total": 5,
+   "todo": 0,
+   "unset": 2,
+   "wip": 0,
+   "done": 3,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 9,
+   "title": "Прожарка — контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/9",
+   "total": 3,
+   "todo": 3,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 6,
+   "title": "Агенты — контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/6",
+   "total": 1,
+   "todo": 1,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 5,
+   "title": "Полигон воркфлоу",
+   "url": "https://github.com/users/bestdeejay-design/projects/5",
+   "total": 0,
+   "todo": 0,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  }
+ ],
+ "tasks": {
+  "added": [],
+  "done": [],
+  "wip": [
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + броня + добыча",
+    "url": "https://github.com/bestdeejay-design/ace/issues/14",
+    "number": 14,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-03T07:00:12Z",
+    "item_updated": "2026-11-09T23:30:30Z",
+    "created_at": "2026-10-30T06:59:07Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Гелиос В3 «Обрастание» принят, КЦ кхарида — новая база",
+    "url": "https://github.com/bestdeejay-design/ace/issues/12",
+    "number": 12,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-03T07:00:15Z",
+    "item_updated": "2026-11-09T23:30:31Z",
+    "created_at": "2026-10-29T18:36:20Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер тревоги, обрезка objective в хедере",
+    "url": "https://github.com/bestdeejay-design/ace/issues/29",
+    "number": 29,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-05T17:05:56Z",
+    "item_updated": "2026-11-09T23:30:39Z",
+    "created_at": "2026-11-05T17:05:40Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на стенде (прод — после приёмки)",
+    "url": "https://github.com/bestdeejay-design/ace/issues/52",
+    "number": 52,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-09T18:51:41Z",
+    "item_updated": "2026-11-09T23:30:53Z",
+    "created_at": "2026-11-09T18:51:38Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово владельца 10.11)",
+    "url": "https://github.com/bestdeejay-design/ace/issues/54",
+    "number": 54,
+    "repo": "bestdeejay-design/ace",
+    "status": "На проверке",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-10T11:26:28Z",
+    "item_updated": "2026-11-10T20:02:27Z",
+    "created_at": "2026-11-10T11:26:19Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "lovii-tech/1",
+    "project_title": "LOVII Audit — Канбан",
+    "project_url": "https://github.com/orgs/lovii-tech/projects/1",
+    "type": "Issue",
+    "title": "[Аудит] Полный аудит платформы 05.11 — код×4, сервер, стенды, интеграции, доки",
+    "url": "https://github.com/lovii-tech/lovii-core/issues/37",
+    "number": 37,
+    "repo": "lovii-tech/lovii-core",
+    "status": "In progress",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-12-03T17:27:57Z",
+    "item_updated": "2026-12-03T17:27:59Z",
+    "created_at": "2026-11-05T07:37:19Z",
+    "closed_at": null,
+    "merged_at": null
+   }
+  ]
+ },
+ "repos_active": [
+  {
+   "name": "axiiom-ru/agents",
+   "commits": 32,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 1,
+   "pr_merged": 1,
+   "commit_list": [
+    {
+     "sha": "a0ac657",
+     "message": "Merge pull request #1 from axiiom-ru/machine/v2-attach",
+     "author": "axiiom-ru",
+     "date": "2026-12-07T18:33:11Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/a0ac657d00e95f11dea24c6d42327b1c70d3d291",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "4e20941",
+     "message": "machine(v2): fragment the greylist entry fully",
+     "author": "agent-executor",
+     "date": "2026-12-07T18:24:32Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/4e2094153c642bfef872be1cc2ce2fc3bd8861d2",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "1a184c5",
+     "message": "machine(v2): sterile public release — banned_names moved to overlay, machine texts in English",
+     "author": "agent-executor",
+     "date": "2026-12-07T18:21:00Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/1a184c5ad24af3886a7f612a9972b421cafd7fcb",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "a22c904",
+     "message": "machine(v2): version discipline — owner rule as a test (changed doc = bumped footer version, same commit); law lines in PROTOCOL/WORKFLOW/README; subagent hardness lines",
+     "author": "agent-executor",
+     "date": "2026-12-07T17:53:46Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/a22c904297b682fc0b09f1abffdb53638a990d8f",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "7505423",
+     "message": "machine(v2): release-stamp repair — restore 0.1.0 colophon on agents cards lost in the rebuild",
+     "author": "agent-coordinator",
+     "date": "2026-12-07T17:58:33Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/7505423c054068750e75610b80610e2e00084cf8",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "154725c",
+     "message": "machine(v2): attach machine adapted from memory-layer — preflight (purity, links, identity gates, memory delegation, regress from overlay), regression (forms/mirrors skip when absent), memory-lint, board_link (English letter fields), wait-signal, install-skills, spawn-pack, project_overlay, guard, create-labels, bus.json, pre-push hook; project overlay + memory root; doc machine pointers",
+     "author": "agent-executor",
+     "date": "2026-12-07T17:52:43Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/154725c470728c668391d97950e8da8ddcf28521",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "f1cbee0",
+     "message": "canon-clean: PR template (supersedes axiiom d9789d4 content)",
+     "author": "agent-executor",
+     "date": "2026-12-07T17:27:04Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/f1cbee06e7d1672318fe5b47e1c7198bbceecbbd",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "6b131c2",
+     "message": "canon-clean: skills — 4 process skills in English, strict tone; domain skills → project overlay",
+     "author": "agent-executor",
+     "date": "2026-12-07T17:25:46Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/6b131c20a3aa3989d4e22d289d6eb220b08e2de5",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "a7acc36",
+     "message": "canon-clean: agents/ rebuilt per research — role contexts, not personas; orchestrator pattern",
+     "author": "agent-executor",
+     "date": "2026-12-07T17:11:50Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/a7acc368dfb24415d16586536a1a0b89259e052e",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "65d2a9e",
+     "message": "canon-clean: ARCHIVE-MAP and HANDOFF translated; harness line hardened",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:53:58Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/65d2a9eb269d6b1ccf655d8af3be32e332da5531",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "711cc5a",
+     "message": "canon-clean: release stamp 0.1.0 on all documents; ADR template translated to English",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:53:16Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/711cc5ad1cb18ed3ee1b13192b908e60f8715192",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "f10f2c6",
+     "message": "canon-clean: stage 4 — protocols, agent rules, decisions cards; colophon 0.1.0",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:52:34Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/f10f2c69a1dcd0563d792d920411d4e03709f857",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "0354aaf",
+     "message": "canon-clean: версия и дата — в подвале каждого документа, заголовки чистые; HARNESS 4.2, остальные 1.0",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:45:42Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/0354aaf81fc2df8c1df58052a4e85eea3c42b873",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "c01a14f",
+     "message": "canon-clean: drop machine provenance line",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:43:34Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/c01a14f0ccace54d848812eb942f050efad7b9b2",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "c2eb266",
+     "message": "canon-clean: drop last provenance note in MEMORY.md",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:43:22Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/c2eb26678fe9b96ea9aab61cc0a8e01a12615594",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "15ad2f4",
+     "message": "canon-clean: no provenance notes in live docs",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:43:12Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/15ad2f49d0bef155dab21ebe720b0f2247a19170",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "53a234a",
+     "message": "canon-clean: README — актуальные файлы и ссылки собранной связки",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:38:50Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/53a234aed31b9ff4f28d64c3fac31a4344afa60d",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "5240537",
+     "message": "canon-clean: strict tone batch — BOARD, BUS (21 markers), OPS, KNOWLEDGE-BASE",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:32:24Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/52405379b72c905ac493bc4a804e306d8fc68d84",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "7eb5783",
+     "message": "canon-clean: strict tone batch — STATUS, roles (4 cards + README), collegium, skills catalog",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:31:42Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/7eb578305fa03057268cf41b248c7c97ec8c54d2",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "b185ecf",
+     "message": "canon-clean: polish translator-flagged spots (domain examples, memory hook, unlock wording)",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:28:50Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/b185ecf88efd8f7f51ce46d78a9feb05ca854a24",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "1aa4409",
+     "message": "canon-clean: translate live canon to English (owner decision 07.12)",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:28:11Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/1aa4409a8ea2b26db6ae1751f0f2cd6452342d11",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "8926d11",
+     "message": "canon-clean: строка версии v4.2 в шапке HARNESS",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:16:15Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/8926d11635eebca898e94ba9f7c3ecfff9f5fc6e",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "61e3a39",
+     "message": "canon-clean: шапка HARNESS вычищена от легаси-огрызков",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:16:01Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/61e3a3944fb1f026c8013fa74f93bdf432994068",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "68652d7",
+     "message": "canon-clean: шапка HARNESS — каноническая версия 4.2",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:15:38Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/68652d7d8cae789a2894ff4547eb9cc0eace05b9",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "3a7faf6",
+     "message": "canon-clean: HARNESS.md в корне — из main (docs/harness/AGENT-HARNESS.md), версия канонизирована как v4.2",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:15:24Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/3a7faf6ae4b56f43fc9a5cc1166bbfe0b38b6b1e",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "52d9546",
+     "message": "canon-clean: MEMORY.md в корне — память первоклассная сущность у входа",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:13:50Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/52d95466441c726400ec350f8fe870d2ce8adf8c",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "66486a7",
+     "message": "canon-clean: README — дерево памяти живо, машина вернётся при переносе",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:12:32Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/66486a7f0a969f9125c80028f764a57daf365897",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "df13c39",
+     "message": "canon-clean: дерево памяти — MEMORY.md (≤120, три слоя, индекс-бюджеты, как записать), ARCHIVE-MAP.md (4 зоны), HANDOFF.template",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:12:17Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/df13c392be8e0a48fac158acd4158509d4818a9e",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "8f50762",
+     "message": "canon-clean: WORKFLOW построчно по фильтру — вырезаны метаданные и дубли (identity, замок, заглушки), 68→46 строк",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:08:54Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/8f5076214edf99a6b2bcdd0c9a28a9245058b351",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "26ab7d1",
+     "message": "canon-clean: AGENTS.md — только полезная гигиена и маршруты; каждая строка = действие или решение агента",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:06:41Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/26ab7d1e36ddae22c9d7cf7ab73678bff2b43629",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "5350e64",
+     "message": "canon-clean: README — только полезное агенту; механика доставки убрана (служебная информация сборщиков)",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:05:04Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/5350e64e98d8e13508ad6a6ddfda997d22738f24",
+     "repo": "axiiom-ru/agents"
+    },
+    {
+     "sha": "c306105",
+     "message": "canon-clean: чистая среда — только три страницы (README каркас, AGENTS вход, WORKFLOW регламент); машина вернётся при переносе в agents/",
+     "author": "agent-executor",
+     "date": "2026-12-07T16:02:41Z",
+     "url": "https://github.com/axiiom-ru/agents/commit/c30610586bc9ee3de22b01129d08a5f13c39a55a",
+     "repo": "axiiom-ru/agents"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/agent-hub",
+   "commits": 4,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "8427523",
+     "message": "chore(board): обновление 2026-12-08T03:50Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-08T03:50:47Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/8427523a6a1267b48b33e71128ea0877131d39fe",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "8f3000e",
+     "message": "chore(board): обновление 2026-12-07T14:35Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-07T14:35:49Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/8f3000ef7f4469f2d4742ae115e9b7f7227e623b",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "3d8beab",
+     "message": "chore(board): обновление 2026-12-07T03:58Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-07T03:58:26Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/3d8beabeb3414c6c0a4facbb28099f43b46bc4cf",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "b6bc2d2",
+     "message": "chore(board): обновление 2026-12-06T22:58Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-06T22:58:41Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/b6bc2d2a03985b3871ea4fc05337c13db2f24c06",
+     "repo": "bestdeejay-design/agent-hub"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/lovii-promo",
+   "commits": 2,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "dc0045c",
+     "message": "docs: зеркала промтов групп 02/03, чекер ссылок и живые ссылки во всём пакете",
+     "author": "bestdeejay-design",
+     "date": "2026-12-06T22:26:53Z",
+     "url": "https://github.com/bestdeejay-design/lovii-promo/commit/dc0045c45328e4df376232b7b379730b04173ba5",
+     "repo": "bestdeejay-design/lovii-promo"
+    },
+    {
+     "sha": "a88e226",
+     "message": "docs: зеркала приватных источников и рабочие ссылки во всём пакете",
+     "author": "bestdeejay-design",
+     "date": "2026-12-06T22:21:08Z",
+     "url": "https://github.com/bestdeejay-design/lovii-promo/commit/a88e226054db804252aef6878de84f36405297eb",
+     "repo": "bestdeejay-design/lovii-promo"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/repo-catalog",
+   "commits": 2,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "0ae19c8",
+     "message": "chore(board): пересборка 2026-12-07T19:42Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-07T19:42:27Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/0ae19c8357ff1e488ca1789035a5a2fa0878bf60",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "ccc22f3",
+     "message": "reports: 2026-12-06 (Actions)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-07T13:09:07Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/ccc22f32c7aaa5b0d998bd6a83f3db5312e0538b",
+     "repo": "bestdeejay-design/repo-catalog"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/bestdeejay-design",
+   "commits": 1,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "9756f55",
+     "message": "chore: update profile badges",
+     "author": "bestdeejay-design",
+     "date": "2026-12-07T18:52:46Z",
+     "url": "https://github.com/bestdeejay-design/bestdeejay-design/commit/9756f55ae31e58d6f5eb9389c45d0991865c6d83",
+     "repo": "bestdeejay-design/bestdeejay-design"
+    }
+   ]
+  },
+  {
+   "name": "rucorp/accounts",
+   "commits": 1,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "007c449",
+     "message": "Автопроверка доменов 07.12.2026 00:00",
+     "author": "bestdeejay-design",
+     "date": "2026-12-07T06:00:52Z",
+     "url": "https://github.com/rucorp/accounts/commit/007c44930f554a62aa8c8834dbe788be6f15612f",
+     "repo": "rucorp/accounts"
+    }
+   ]
+  }
+ ],
+ "issues_outside_boards": [],
+ "attention": [
+  "**Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + бро…** — в работе, но без движения 28 дн. (Alien Cosmic — задачи, [#14](https://github.com/bestdeejay-design/ace/issues/14))",
+  "**Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Ге…** — в работе, но без движения 28 дн. (Alien Cosmic — задачи, [#12](https://github.com/bestdeejay-design/ace/issues/12))",
+  "**UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер трев…** — в работе, но без движения 28 дн. (Alien Cosmic — задачи, [#29](https://github.com/bestdeejay-design/ace/issues/29))",
+  "**Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на с…** — в работе, но без движения 28 дн. (Alien Cosmic — задачи, [#52](https://github.com/bestdeejay-design/ace/issues/52))",
+  "**PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово …** — в работе, но без движения 27 дн. (Alien Cosmic — задачи, [#54](https://github.com/bestdeejay-design/ace/issues/54))",
+  "**Полигон воркфлоу** — доска пуста (`bestdeejay-design/5`)"
+ ],
+ "local_debt": null
+}
