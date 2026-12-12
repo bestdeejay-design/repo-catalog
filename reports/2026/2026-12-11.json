@@ -1,0 +1,525 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-12T20:59:48.097300+03:00",
+ "window": {
+  "start": "2026-12-11T00:00:00+03:00",
+  "end": "2026-12-12T00:00:00+03:00"
+ },
+ "coverage": {
+  "owners": [
+   "bestdeejay-design",
+   "lovii-tech",
+   "axiiom-ru",
+   "lovii-ru",
+   "rucorp"
+  ],
+  "repos_total": 168,
+  "repos_archived": 5,
+  "projects": 14,
+  "tasks_total": 290
+ },
+ "summary": {
+  "added": 1,
+  "done": 0,
+  "in_progress": 6,
+  "commits": 10,
+  "repos_active": 6,
+  "issues_new": 5,
+  "issues_closed": 2,
+  "pr_open": 0,
+  "pr_merged": 0,
+  "attention": 6
+ },
+ "boards": [
+  {
+   "owner": "bestdeejay-design",
+   "number": 1,
+   "title": "Fonotext — центр задач",
+   "url": "https://github.com/users/bestdeejay-design/projects/1",
+   "total": 100,
+   "todo": 36,
+   "unset": 0,
+   "wip": 0,
+   "done": 64,
+   "added": 1,
+   "closed": 0
+  },
+  {
+   "owner": "lovii-tech",
+   "number": 1,
+   "title": "LOVII Audit — Канбан",
+   "url": "https://github.com/orgs/lovii-tech/projects/1",
+   "total": 51,
+   "todo": 49,
+   "unset": 0,
+   "wip": 1,
+   "done": 1,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 3,
+   "title": "Alien Cosmic — задачи",
+   "url": "https://github.com/users/bestdeejay-design/projects/3",
+   "total": 27,
+   "todo": 17,
+   "unset": 5,
+   "wip": 5,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 4,
+   "title": "Dajet UI — единая нативная база (macOS 27)",
+   "url": "https://github.com/users/bestdeejay-design/projects/4",
+   "total": 26,
+   "todo": 24,
+   "unset": 0,
+   "wip": 0,
+   "done": 2,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 12,
+   "title": "BRIIX — доска координатора",
+   "url": "https://github.com/users/bestdeejay-design/projects/12",
+   "total": 22,
+   "todo": 16,
+   "unset": 0,
+   "wip": 0,
+   "done": 6,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 8,
+   "title": "APPS",
+   "url": "https://github.com/users/bestdeejay-design/projects/8",
+   "total": 16,
+   "todo": 16,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 10,
+   "title": "AI-платформа",
+   "url": "https://github.com/users/bestdeejay-design/projects/10",
+   "total": 15,
+   "todo": 15,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 11,
+   "title": "INFRA — журнал изменений",
+   "url": "https://github.com/users/bestdeejay-design/projects/11",
+   "total": 11,
+   "todo": 10,
+   "unset": 0,
+   "wip": 0,
+   "done": 1,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 13,
+   "title": "LOVII — доска координатора",
+   "url": "https://github.com/users/bestdeejay-design/projects/13",
+   "total": 11,
+   "todo": 3,
+   "unset": 0,
+   "wip": 0,
+   "done": 8,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 7,
+   "title": "tgbots Контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/7",
+   "total": 5,
+   "todo": 0,
+   "unset": 2,
+   "wip": 0,
+   "done": 3,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 9,
+   "title": "Прожарка — контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/9",
+   "total": 3,
+   "todo": 3,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 14,
+   "title": "Заявки",
+   "url": "https://github.com/users/bestdeejay-design/projects/14",
+   "total": 2,
+   "todo": 2,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 6,
+   "title": "Агенты — контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/6",
+   "total": 1,
+   "todo": 1,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 5,
+   "title": "Полигон воркфлоу",
+   "url": "https://github.com/users/bestdeejay-design/projects/5",
+   "total": 0,
+   "todo": 0,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  }
+ ],
+ "tasks": {
+  "added": [
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "Issue",
+    "title": "GPU-парк и полный цикл: схема максимальной утилизации без потери качества (многопоточно, с замером до/после)",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/issues/327",
+    "number": 327,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Todo",
+    "bucket": "todo",
+    "state": "OPEN",
+    "item_created": "2026-12-11T16:06:17Z",
+    "item_updated": "2026-12-11T16:06:18Z",
+    "created_at": "2026-12-11T16:06:15Z",
+    "closed_at": null,
+    "merged_at": null
+   }
+  ],
+  "done": [],
+  "wip": [
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + броня + добыча",
+    "url": "https://github.com/bestdeejay-design/ace/issues/14",
+    "number": 14,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-03T07:00:12Z",
+    "item_updated": "2026-11-09T23:30:30Z",
+    "created_at": "2026-10-30T06:59:07Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Гелиос В3 «Обрастание» принят, КЦ кхарида — новая база",
+    "url": "https://github.com/bestdeejay-design/ace/issues/12",
+    "number": 12,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-03T07:00:15Z",
+    "item_updated": "2026-11-09T23:30:31Z",
+    "created_at": "2026-10-29T18:36:20Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер тревоги, обрезка objective в хедере",
+    "url": "https://github.com/bestdeejay-design/ace/issues/29",
+    "number": 29,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-05T17:05:56Z",
+    "item_updated": "2026-11-09T23:30:39Z",
+    "created_at": "2026-11-05T17:05:40Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на стенде (прод — после приёмки)",
+    "url": "https://github.com/bestdeejay-design/ace/issues/52",
+    "number": 52,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-09T18:51:41Z",
+    "item_updated": "2026-11-09T23:30:53Z",
+    "created_at": "2026-11-09T18:51:38Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово владельца 10.11)",
+    "url": "https://github.com/bestdeejay-design/ace/issues/54",
+    "number": 54,
+    "repo": "bestdeejay-design/ace",
+    "status": "На проверке",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-10T11:26:28Z",
+    "item_updated": "2026-11-10T20:02:27Z",
+    "created_at": "2026-11-10T11:26:19Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "lovii-tech/1",
+    "project_title": "LOVII Audit — Канбан",
+    "project_url": "https://github.com/orgs/lovii-tech/projects/1",
+    "type": "Issue",
+    "title": "[Аудит] Полный аудит платформы 05.11 — код×4, сервер, стенды, интеграции, доки",
+    "url": "https://github.com/lovii-tech/lovii-core/issues/37",
+    "number": 37,
+    "repo": "lovii-tech/lovii-core",
+    "status": "In progress",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-12-03T17:27:57Z",
+    "item_updated": "2026-12-03T17:27:59Z",
+    "created_at": "2026-11-05T07:37:19Z",
+    "closed_at": null,
+    "merged_at": null
+   }
+  ]
+ },
+ "repos_active": [
+  {
+   "name": "bestdeejay-design/agent-hub",
+   "commits": 3,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "2322165",
+     "message": "chore(board): обновление 2026-12-12T17:29Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-12T17:29:19Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/232216533b6a415df4fc358aab52b72429c67762",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "c7036c2",
+     "message": "chore(board): обновление 2026-12-12T02:55Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-12T02:55:52Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/c7036c2ac373dcc40ec38981a18ab6d79c92e88b",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "cdc238b",
+     "message": "chore(board): обновление 2026-12-11T09:34Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-11T09:34:20Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/cdc238bee58b50d4888381021b2f29a59bf18dc9",
+     "repo": "bestdeejay-design/agent-hub"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/repo-catalog",
+   "commits": 3,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "ab6e2d4",
+     "message": "chore(board): пересборка 2026-12-11T23:36Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-11T23:36:44Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/ab6e2d44c813fca823659ea4d94196c52dc5b757",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "80a7c49",
+     "message": "reports: 2026-12-10 (Actions)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-11T19:23:27Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/80a7c4974a99a20e85784a888ee784e880eeb88d",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "6468a33",
+     "message": "chore(board): пересборка 2026-12-10T22:52Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-10T22:52:22Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/6468a339301a9f547dc126839b04ba64b4d14a2b",
+     "repo": "bestdeejay-design/repo-catalog"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/mail",
+   "commits": 2,
+   "issue_new": 3,
+   "issue_closed": 2,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "1854f22",
+     "message": "handoff: обновлён итог — домены/ящики/пересылка/брендинг/мониторинг",
+     "author": "bestdeejay-design",
+     "date": "2026-12-10T23:05:58Z",
+     "url": "https://github.com/bestdeejay-design/mail/commit/1854f22a62a06b130fbb2b4eeacb3bebcb4b6b02",
+     "repo": "bestdeejay-design/mail"
+    },
+    {
+     "sha": "e40215f",
+     "message": "ui: кастомный CSS логина mailcow (v2, радиусы/тёмная тема)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-10T21:36:09Z",
+     "url": "https://github.com/bestdeejay-design/mail/commit/e40215f5f9b670232df1190da199b3d3efc18731",
+     "repo": "bestdeejay-design/mail"
+    }
+   ]
+  },
+  {
+   "name": "axiiom-ru/lovii",
+   "commits": 2,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "6521b53",
+     "message": "docs: убрать абзац про репозиторий-источник lovii-ru/lovii-docs из README",
+     "author": "zwork",
+     "date": "2026-12-11T17:04:02Z",
+     "url": "https://github.com/axiiom-ru/lovii/commit/6521b532f1927cacd0fcbee735c13fda917ac562",
+     "repo": "axiiom-ru/lovii"
+    },
+    {
+     "sha": "8c5dcf0",
+     "message": "docs(политика ПД): убрать ООО «Kuper» из перечня третьих лиц, версия 1.0.1 -> 1.0.2",
+     "author": "zwork",
+     "date": "2026-12-11T16:36:17Z",
+     "url": "https://github.com/axiiom-ru/lovii/commit/8c5dcf0e9e0106a7a1c1ead49ce43462a0ffa925",
+     "repo": "axiiom-ru/lovii"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/fonotext-server",
+   "commits": 0,
+   "issue_new": 1,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": []
+  },
+  {
+   "name": "lovii-tech/lovii-core",
+   "commits": 0,
+   "issue_new": 1,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": []
+  }
+ ],
+ "issues_outside_boards": [
+  {
+   "repo": "bestdeejay-design/mail",
+   "number": 9,
+   "title": "Приёмка пилота после PTR: FCrDNS, контрольные письма, Authentication-Results",
+   "url": "https://github.com/bestdeejay-design/mail/issues/9"
+  },
+  {
+   "repo": "bestdeejay-design/mail",
+   "number": 10,
+   "title": "Секреты пилота: перенести в хранилище, удалить /root/mailcow-mailboxes.txt",
+   "url": "https://github.com/bestdeejay-design/mail/issues/10"
+  },
+  {
+   "repo": "bestdeejay-design/mail",
+   "number": 11,
+   "title": "Решение: smarthost vs прямая отправка (после приёмки) + прогрев IP",
+   "url": "https://github.com/bestdeejay-design/mail/issues/11"
+  },
+  {
+   "repo": "lovii-tech/lovii-core",
+   "number": 99,
+   "title": "Предзаказы при закрытой точке: слоты на утро/открытие, статусы «предзаказ оформлен/принят», оповещения покупателю и точке",
+   "url": "https://github.com/lovii-tech/lovii-core/issues/99"
+  }
+ ],
+ "attention": [
+  "**Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + бро…** — в работе, но без движения 32 дн. (Alien Cosmic — задачи, [#14](https://github.com/bestdeejay-design/ace/issues/14))",
+  "**Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Ге…** — в работе, но без движения 32 дн. (Alien Cosmic — задачи, [#12](https://github.com/bestdeejay-design/ace/issues/12))",
+  "**UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер трев…** — в работе, но без движения 32 дн. (Alien Cosmic — задачи, [#29](https://github.com/bestdeejay-design/ace/issues/29))",
+  "**Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на с…** — в работе, но без движения 32 дн. (Alien Cosmic — задачи, [#52](https://github.com/bestdeejay-design/ace/issues/52))",
+  "**PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово …** — в работе, но без движения 31 дн. (Alien Cosmic — задачи, [#54](https://github.com/bestdeejay-design/ace/issues/54))",
+  "**Полигон воркфлоу** — доска пуста (`bestdeejay-design/5`)"
+ ],
+ "local_debt": null
+}
