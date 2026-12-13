@@ -1,0 +1,607 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-13T20:29:01.857437+03:00",
+ "window": {
+  "start": "2026-12-12T00:00:00+03:00",
+  "end": "2026-12-13T00:00:00+03:00"
+ },
+ "coverage": {
+  "owners": [
+   "bestdeejay-design",
+   "lovii-tech",
+   "axiiom-ru",
+   "lovii-ru",
+   "rucorp"
+  ],
+  "repos_total": 168,
+  "repos_archived": 5,
+  "projects": 14,
+  "tasks_total": 290
+ },
+ "summary": {
+  "added": 0,
+  "done": 0,
+  "in_progress": 6,
+  "commits": 28,
+  "repos_active": 4,
+  "issues_new": 0,
+  "issues_closed": 0,
+  "pr_open": 0,
+  "pr_merged": 0,
+  "attention": 6
+ },
+ "boards": [
+  {
+   "owner": "bestdeejay-design",
+   "number": 1,
+   "title": "Fonotext — центр задач",
+   "url": "https://github.com/users/bestdeejay-design/projects/1",
+   "total": 100,
+   "todo": 36,
+   "unset": 0,
+   "wip": 0,
+   "done": 64,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "lovii-tech",
+   "number": 1,
+   "title": "LOVII Audit — Канбан",
+   "url": "https://github.com/orgs/lovii-tech/projects/1",
+   "total": 51,
+   "todo": 49,
+   "unset": 0,
+   "wip": 1,
+   "done": 1,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 3,
+   "title": "Alien Cosmic — задачи",
+   "url": "https://github.com/users/bestdeejay-design/projects/3",
+   "total": 27,
+   "todo": 17,
+   "unset": 5,
+   "wip": 5,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 4,
+   "title": "Dajet UI — единая нативная база (macOS 27)",
+   "url": "https://github.com/users/bestdeejay-design/projects/4",
+   "total": 26,
+   "todo": 24,
+   "unset": 0,
+   "wip": 0,
+   "done": 2,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 12,
+   "title": "BRIIX — доска координатора",
+   "url": "https://github.com/users/bestdeejay-design/projects/12",
+   "total": 22,
+   "todo": 16,
+   "unset": 0,
+   "wip": 0,
+   "done": 6,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 8,
+   "title": "APPS",
+   "url": "https://github.com/users/bestdeejay-design/projects/8",
+   "total": 16,
+   "todo": 16,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 10,
+   "title": "AI-платформа",
+   "url": "https://github.com/users/bestdeejay-design/projects/10",
+   "total": 15,
+   "todo": 15,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 11,
+   "title": "INFRA — журнал изменений",
+   "url": "https://github.com/users/bestdeejay-design/projects/11",
+   "total": 11,
+   "todo": 10,
+   "unset": 0,
+   "wip": 0,
+   "done": 1,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 13,
+   "title": "LOVII — доска координатора",
+   "url": "https://github.com/users/bestdeejay-design/projects/13",
+   "total": 11,
+   "todo": 3,
+   "unset": 0,
+   "wip": 0,
+   "done": 8,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 7,
+   "title": "tgbots Контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/7",
+   "total": 5,
+   "todo": 0,
+   "unset": 2,
+   "wip": 0,
+   "done": 3,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 9,
+   "title": "Прожарка — контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/9",
+   "total": 3,
+   "todo": 3,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 14,
+   "title": "Заявки",
+   "url": "https://github.com/users/bestdeejay-design/projects/14",
+   "total": 2,
+   "todo": 2,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 6,
+   "title": "Агенты — контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/6",
+   "total": 1,
+   "todo": 1,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 5,
+   "title": "Полигон воркфлоу",
+   "url": "https://github.com/users/bestdeejay-design/projects/5",
+   "total": 0,
+   "todo": 0,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  }
+ ],
+ "tasks": {
+  "added": [],
+  "done": [],
+  "wip": [
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + броня + добыча",
+    "url": "https://github.com/bestdeejay-design/ace/issues/14",
+    "number": 14,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-03T07:00:12Z",
+    "item_updated": "2026-11-09T23:30:30Z",
+    "created_at": "2026-10-30T06:59:07Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Гелиос В3 «Обрастание» принят, КЦ кхарида — новая база",
+    "url": "https://github.com/bestdeejay-design/ace/issues/12",
+    "number": 12,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-03T07:00:15Z",
+    "item_updated": "2026-11-09T23:30:31Z",
+    "created_at": "2026-10-29T18:36:20Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер тревоги, обрезка objective в хедере",
+    "url": "https://github.com/bestdeejay-design/ace/issues/29",
+    "number": 29,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-05T17:05:56Z",
+    "item_updated": "2026-11-09T23:30:39Z",
+    "created_at": "2026-11-05T17:05:40Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на стенде (прод — после приёмки)",
+    "url": "https://github.com/bestdeejay-design/ace/issues/52",
+    "number": 52,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-09T18:51:41Z",
+    "item_updated": "2026-11-09T23:30:53Z",
+    "created_at": "2026-11-09T18:51:38Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово владельца 10.11)",
+    "url": "https://github.com/bestdeejay-design/ace/issues/54",
+    "number": 54,
+    "repo": "bestdeejay-design/ace",
+    "status": "На проверке",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-10T11:26:28Z",
+    "item_updated": "2026-11-10T20:02:27Z",
+    "created_at": "2026-11-10T11:26:19Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "lovii-tech/1",
+    "project_title": "LOVII Audit — Канбан",
+    "project_url": "https://github.com/orgs/lovii-tech/projects/1",
+    "type": "Issue",
+    "title": "[Аудит] Полный аудит платформы 05.11 — код×4, сервер, стенды, интеграции, доки",
+    "url": "https://github.com/lovii-tech/lovii-core/issues/37",
+    "number": 37,
+    "repo": "lovii-tech/lovii-core",
+    "status": "In progress",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-12-03T17:27:57Z",
+    "item_updated": "2026-12-03T17:27:59Z",
+    "created_at": "2026-11-05T07:37:19Z",
+    "closed_at": null,
+    "merged_at": null
+   }
+  ]
+ },
+ "repos_active": [
+  {
+   "name": "bestdeejay-design/lovii_docs",
+   "commits": 20,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "925d9de",
+     "message": "docs: fix broken links in skills-reference and mark historical stale lines",
+     "author": "agent-executor",
+     "date": "2026-12-12T23:07:52Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/925d9de862e27f19cc009037a61388ba93ece132",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "8f3fceb",
+     "message": "docs(org): убрана сноска «(прямой связи «гендир → отдел» нет)» — она стояла 5 раз в лайт-версии и 3 раза на схемах",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:22:53Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/8f3fceb5ab1a6903823fa2640f0493ee580daf3f",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "ec757d9",
+     "message": "docs(org): 2.6 в дереве — как в заголовке карточки («Обратная связь»)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:18:26Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/ec757d92140c23c945e1b1336b7e25d40430150d",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "8a31543",
+     "message": "docs(org): подписи подразделений на схемах — как в тексте (1.1, 1.3)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:18:04Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/8a3154315311cd9a9bf631af8e513af2f3cba6a6",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "a26e81c",
+     "message": "docs(org): метки подразделений на mermaid-схемах совпадают с деревом §3.1",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:17:44Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/a26e81c6e8c5789b7bde88bcf48d4ac6991e095b",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "38645a4",
+     "message": "docs(org): чистка полной версии — миссии, §4 без дубля колонки, RACI и повтор про 3.6",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:17:21Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/38645a430a08539d5e0b7dbba51806056e7cb2b9",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "7dbda14",
+     "message": "docs(org): из лайт-версии убраны 32 дословных повтора «Назначение = строка таблицы»; KPI секретариата свои",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:14:36Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/7dbda1415c29a636d370ce6a2a5b8fbdcbbcf6a3",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "fbee632",
+     "message": "docs(org): лайт-версия автономна — убраны все ссылки на полную версию, канон и номера разделов",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:12:18Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/fbee632bec2ebe048404e039c8c7ef0646ec0f24",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "ea99ccb",
+     "message": "fix(org): нумерованные списки в HTML-версии — настоящий ol, а не абзац со <br>",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:07:16Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/ea99ccbf9540c52e53f037dba6d1d641e4c37035",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "5158080",
+     "message": "fix(org): убран двойной заголовок над схемой и хвостовой мусор в HTML",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:06:54Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/5158080e21a30ef4070af72be706e1487ca2a76a",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "71102f6",
+     "message": "docs(org): убраны повторы про HQ-вертикаль и ИИ в §1 и §2",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:05:08Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/71102f6deebc84a989f21c2e3e3d04ad34454086",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "d2fdfec",
+     "message": "docs(org): убраны служебные сноски — «как читать», «задача этого файла», «что изменилось в версии», происхождение и источники названий",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T22:00:26Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/d2fdfec5eab4c23a730883b872ab00f7ec8109d9",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "1f86025",
+     "message": "docs(org): HTML-версия лайт-структуры — один файл, схема внутри, печать в PDF",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T21:44:50Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/1f860251ed2f11fd1f9aee7c2215d39cd1f6bc7e",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "7608a87",
+     "message": "docs(org): v6.0 — HQ как коллегия управления, прямая связь гендир→отдел убрана со схем",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T21:28:06Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/7608a87c09c3c69701f923ed1949a08ae66ebf75",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "5e871d5",
+     "message": "docs(org): v5.0 — риск и комплаенс (5.6), RevOps (1.7), внутренний контроль (3.6); ревизия корпуса и бенчмарк",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T21:19:46Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/5e871d55d2526f290cd04ec690566f1e089ee91a",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "fc66208",
+     "message": "docs(org): v4.0 — уровни только целые, 0 → 1 → 2 → 3 → 4",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T21:09:47Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/fc66208ff45fb66ca530db3e2e8836ce31bef924",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "26d5090",
+     "message": "docs(org): v3.1 — штаб = HQ, это руководители отделов",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T21:05:31Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/26d50906bd81403ee07547ceebb0b20378d83405",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "dd7f33c",
+     "message": "docs(org): v3.0 — ИИ убран из управления, лайт-версия, книжная схема А3",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T21:00:01Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/dd7f33c48322cdef4ece58b046453cb946ab58d9",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "e52b506",
+     "message": "docs(org): v2.2 — схемы перерисованы по уровням, без пересечений",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T20:53:33Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/e52b5063acfafcc620edaa6e0c19511e2a7cde46",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "d0b0c69",
+     "message": "docs(org): v2.1 — города и франчайзи, лояльность и промо по контексту репозитория",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T20:45:53Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/d0b0c69365a3fdfe9fff2690ff070555f8583d10",
+     "repo": "bestdeejay-design/lovii_docs"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/agent-hub",
+   "commits": 3,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "b33a6aa",
+     "message": "chore(board): обновление 2026-12-13T06:59Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-13T06:59:32Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/b33a6aa1a33d1bd80cbd8ce2e4d9a9cc5398492d",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "2322165",
+     "message": "chore(board): обновление 2026-12-12T17:29Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-12T17:29:19Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/232216533b6a415df4fc358aab52b72429c67762",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "c7036c2",
+     "message": "chore(board): обновление 2026-12-12T02:55Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-12T02:55:52Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/c7036c2ac373dcc40ec38981a18ab6d79c92e88b",
+     "repo": "bestdeejay-design/agent-hub"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/repo-catalog",
+   "commits": 3,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "f03eab5",
+     "message": "chore(board): пересборка 2026-12-12T22:16Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-12T22:16:47Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/f03eab5fce0ebeb6127e4fa073c047743306da6f",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "fc7e31c",
+     "message": "reports: 2026-12-11 (Actions)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-12T18:00:28Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/fc7e31caa7079726bece1c43ca4b7ccb0e55bc91",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "ab6e2d4",
+     "message": "chore(board): пересборка 2026-12-11T23:36Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-11T23:36:44Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/ab6e2d44c813fca823659ea4d94196c52dc5b757",
+     "repo": "bestdeejay-design/repo-catalog"
+    }
+   ]
+  },
+  {
+   "name": "lovii-tech/lovii-docs-internal",
+   "commits": 2,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "c98e20e",
+     "message": "sync: внутренний контур 2026-12-12T23:08Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-12T23:08:40Z",
+     "url": "https://github.com/lovii-tech/lovii-docs-internal/commit/c98e20ea0fdfe54f74fa60bce590a654f4ff9dd3",
+     "repo": "lovii-tech/lovii-docs-internal"
+    },
+    {
+     "sha": "4e0e910",
+     "message": "sync: внутренний контур 2026-12-12T22:51Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-12T22:51:53Z",
+     "url": "https://github.com/lovii-tech/lovii-docs-internal/commit/4e0e91042495b8b0fcc2fde25d3c86d7548b4c12",
+     "repo": "lovii-tech/lovii-docs-internal"
+    }
+   ]
+  }
+ ],
+ "issues_outside_boards": [],
+ "attention": [
+  "**Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + бро…** — в работе, но без движения 33 дн. (Alien Cosmic — задачи, [#14](https://github.com/bestdeejay-design/ace/issues/14))",
+  "**Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Ге…** — в работе, но без движения 33 дн. (Alien Cosmic — задачи, [#12](https://github.com/bestdeejay-design/ace/issues/12))",
+  "**UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер трев…** — в работе, но без движения 33 дн. (Alien Cosmic — задачи, [#29](https://github.com/bestdeejay-design/ace/issues/29))",
+  "**Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на с…** — в работе, но без движения 33 дн. (Alien Cosmic — задачи, [#52](https://github.com/bestdeejay-design/ace/issues/52))",
+  "**PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово …** — в работе, но без движения 32 дн. (Alien Cosmic — задачи, [#54](https://github.com/bestdeejay-design/ace/issues/54))",
+  "**Полигон воркфлоу** — доска пуста (`bestdeejay-design/5`)"
+ ],
+ "local_debt": null
+}
