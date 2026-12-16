@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-16T01:56:20.688638+03:00",
+ "generated_at": "2026-12-16T17:13:48.420866+03:00",
  "window": {
   "start": "2026-12-15T00:00:00+03:00",
   "end": "2026-12-16T00:00:00+03:00"
@@ -22,8 +22,8 @@
   "added": 5,
   "done": 0,
   "in_progress": 6,
-  "commits": 3,
-  "repos_active": 6,
+  "commits": 7,
+  "repos_active": 7,
   "issues_new": 4,
   "issues_closed": 0,
   "pr_open": 5,
@@ -421,13 +421,55 @@
  },
  "repos_active": [
   {
-   "name": "bestdeejay-design/agent-hub",
-   "commits": 1,
+   "name": "bestdeejay-design/repo-catalog",
+   "commits": 3,
    "issue_new": 0,
    "issue_closed": 0,
    "pr_open": 0,
    "pr_merged": 0,
    "commit_list": [
+    {
+     "sha": "91a2645",
+     "message": "chore(board): пересборка 2026-12-16T02:23Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-16T02:23:11Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/91a2645a21801db60851a908938afe3bc81f85e2",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "4342343",
+     "message": "reports: 2026-12-15 (Actions)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-15T22:57:01Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/4342343e79c24bcc3710d4c2b191886a22a13964",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "c2a9ebf",
+     "message": "chore(board): пересборка 2026-12-15T01:54Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-15T01:54:18Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/c2a9ebf3977bbea8681f1d61fa233f5a980ade21",
+     "repo": "bestdeejay-design/repo-catalog"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/agent-hub",
+   "commits": 2,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "b4aa88d",
+     "message": "chore(board): обновление 2026-12-16T03:15Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-16T03:15:44Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/b4aa88d654e7e3755678e1623413455ec38407ee",
+     "repo": "bestdeejay-design/agent-hub"
+    },
     {
      "sha": "376e9b2",
      "message": "chore(board): обновление 2026-12-15T07:47Z",
@@ -439,7 +481,7 @@
    ]
   },
   {
-   "name": "bestdeejay-design/repo-catalog",
+   "name": "bestdeejay-design/bestdeejay-design",
    "commits": 1,
    "issue_new": 0,
    "issue_closed": 0,
@@ -447,12 +489,12 @@
    "pr_merged": 0,
    "commit_list": [
     {
-     "sha": "c2a9ebf",
-     "message": "chore(board): пересборка 2026-12-15T01:54Z",
-     "author": "github-actions[bot]",
-     "date": "2026-12-15T01:54:18Z",
-     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/c2a9ebf3977bbea8681f1d61fa233f5a980ade21",
-     "repo": "bestdeejay-design/repo-catalog"
+     "sha": "d99396f",
+     "message": "chore: update profile badges",
+     "author": "bestdeejay-design",
+     "date": "2026-12-16T02:05:28Z",
+     "url": "https://github.com/bestdeejay-design/bestdeejay-design/commit/d99396f55ac74fa1974d2b0725a202e94e0e60a6",
+     "repo": "bestdeejay-design/bestdeejay-design"
     }
    ]
   },
@@ -504,10 +546,10 @@
  ],
  "issues_outside_boards": [],
  "attention": [
-  "**Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + бро…** — в работе, но без движения 35 дн. (Alien Cosmic — задачи, [#14](https://github.com/bestdeejay-design/ace/issues/14))",
-  "**Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Ге…** — в работе, но без движения 35 дн. (Alien Cosmic — задачи, [#12](https://github.com/bestdeejay-design/ace/issues/12))",
-  "**UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер трев…** — в работе, но без движения 35 дн. (Alien Cosmic — задачи, [#29](https://github.com/bestdeejay-design/ace/issues/29))",
-  "**Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на с…** — в работе, но без движения 35 дн. (Alien Cosmic — задачи, [#52](https://github.com/bestdeejay-design/ace/issues/52))",
+  "**Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + бро…** — в работе, но без движения 36 дн. (Alien Cosmic — задачи, [#14](https://github.com/bestdeejay-design/ace/issues/14))",
+  "**Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Ге…** — в работе, но без движения 36 дн. (Alien Cosmic — задачи, [#12](https://github.com/bestdeejay-design/ace/issues/12))",
+  "**UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер трев…** — в работе, но без движения 36 дн. (Alien Cosmic — задачи, [#29](https://github.com/bestdeejay-design/ace/issues/29))",
+  "**Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на с…** — в работе, но без движения 36 дн. (Alien Cosmic — задачи, [#52](https://github.com/bestdeejay-design/ace/issues/52))",
   "**PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово …** — в работе, но без движения 35 дн. (Alien Cosmic — задачи, [#54](https://github.com/bestdeejay-design/ace/issues/54))",
   "**Полигон воркфлоу** — доска пуста (`bestdeejay-design/5`)"
  ],
