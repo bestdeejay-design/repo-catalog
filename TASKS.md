@@ -15,7 +15,7 @@
 Приоритеты: **P1** — брать в работу сейчас · **P2** — референс, когда дойдут руки ·
 **P3** — полка (знать, что есть).
 
-Полные описания всех 134 — в [STARS.md](./STARS.md). Разбор восьмёрки — в [STARS-REVIEW.md](./STARS-REVIEW.md).
+Полные описания всех 139 — в [STARS.md](./STARS.md). Разбор восьмёрки — в [STARS-REVIEW.md](./STARS-REVIEW.md).
 
 **Доска каталога:** [BOARD.md](./BOARD.md) — те же репозитории, но по стадиям.
 
@@ -90,6 +90,7 @@ CLI, браузер. Модели — любые, с ротацией и учё�
 | [`affaan-m/ECC`](https://github.com/affaan-m/ECC) | 310k | P2 | Слои поведения агента (навыки / инстинкты / память / политика) как переносимые артефакты |
 | [`ComposioHQ/awesome-claude-skills`](https://github.com/ComposioHQ/awesome-claude-skills) | 80k | P3 | Каталог готовых скиллов: искать перед тем, как писать свой |
 | [`obsidianmd/obsidian-skills`](https://github.com/obsidianmd/obsidian-skills) | 54k | P3 | Как вендор описывает свои форматы для агента — образец скилла к собственному формату |
+| [`axiiom-ru/agents`](https://github.com/axiiom-ru/agents) | 7 | **P1** | Свой канон «владелец — координатор — агенты»: стерильное ядро + проектный оверлей `project.json`. Опора протокола для центра агентов |
 
 **Чего в звёздах нет, а для центра нужно:** брокер очередей с приоритетами, хранилище сессий
 агентов, слой секретов и политик. Это писать самому — донора нет.
@@ -131,6 +132,8 @@ Swift/SwiftUI/AppKit, без Electron. Ключевое — ощущение с�
 | [`obsproject/obs-studio`](https://github.com/obsproject/obs-studio) | 78k | P3 | Захват экрана/стриминг: справочник, если понадобится запись |
 | [`dajetbro/dajetbro`](https://github.com/dajetbro/dajetbro) | 1 | P3 | Свой профиль бренда Dajet |
 | [`iina/iina`](https://github.com/iina/iina) | 47k | P3 | Нативный плеер поверх mpv: интеграция медиаядра, меню, настройки — референс для `dajet` |
+| [`anomalyco/hex`](https://github.com/anomalyco/hex) | 11.4k | **P1** | Локальная диктовка офлайн: удержал клавишу — наговорил — текст в активном окне; Rust-ядро + нативные оболочки, русский через GigaAM v3, локальный API. Референс голосового ввода для Dajet |
+| [`rymdimperiet/duopane`](https://github.com/rymdimperiet/duopane) | 2 | P3 | Двухпанельный файловый менеджер на Rust (смесь Double Commander и fman). Маленький «вайбкод»-проект — смотреть нишу, не донора |
 
 ---
 
@@ -156,7 +159,7 @@ Swift/SwiftUI/AppKit, без Electron. Ключевое — ощущение с�
 | [`croffasia/itsaplan`](https://github.com/croffasia/itsaplan) | 1.7k | **P1** | Роли/права агента, назначение задач, REST + webhooks + MCP. Только чтение (AGPL) |
 | [`rucorp/mock-services`](https://github.com/rucorp/mock-services) | 6 | **P1** | Моки банковского эквайринга и ОФД: тестировать оплату без реальных ключей |
 | [`mazze93/stratum`](https://github.com/mazze93/stratum) | 2 | P2 | Append-only леджер решений с гейтами доверия — концепция «доказательство вместо уверенности» |
-| [`reconurge/flowsint`](https://github.com/reconurge/flowsint) | 9.9k | P2 | Граф связей и визуальное расследование — антифрод, связи заведений/клиентов |
+| [`flowsint/flowsint`](https://github.com/flowsint/flowsint) | 10.4k | P2 | Граф связей и визуальное расследование — антифрод, связи заведений/клиентов (репозиторий переехал с `reconurge/flowsint`) |
 | [`arthurpanhku/DocSentinel`](https://github.com/arthurpanhku/DocSentinel) | 88 | P2 | MCP-оценка документов и опросников: проверка карточек по документам |
 | [`presenton/presenton`](https://github.com/presenton/presenton) | 11k | P2 | Документ → презентация, self-hosted, с API. КП и отчёты для клиентов |
 | [`langgenius/dify`](https://github.com/langgenius/dify) | 159k | P2 | Self-hosted RAG/воркфлоу: поддержка базы знаний по заведениям |
@@ -186,6 +189,7 @@ Swift/SwiftUI/AppKit, без Electron. Ключевое — ощущение с�
 | [`XiaomiMiMo/MiMo-V2-Flash`](https://github.com/XiaomiMiMo/MiMo-V2-Flash) | 1.4k | P3 | Дешёвая reasoning-модель под агентные циклы |
 | [`Tencent-Hunyuan/Hy3`](https://github.com/Tencent-Hunyuan/Hy3) | 671 | P3 | Экономика инференса 295B MoE |
 | [`OpenBMB/MiniCPM-V`](https://github.com/OpenBMB/MiniCPM-V) | 27k | P2 | On-device зрение/речь: 35B-A3B MoE и 1B, 3 ГБ памяти на телефоне. Локальный «глаз» приложения без облака |
+| [`SliverFold/LLM-Manager`](https://github.com/SliverFold/LLM-Manager) | 19 | P2 | Веб-панель локального LLM-стека: vLLM / llama.cpp / Ollama / LM Studio, LiteLLM-шлюз, монитор VRAM. Linux + Windows — как референс архитектуры, не рабочее окружение на macOS |
 | [`net-merge/net-merge`](https://github.com/net-merge/net-merge) | 2.6k | P3 | Агрегация каналов (Wi-Fi + LTE). К трём задачам не относится — на полке |
 | [`BEPb/image_to_prompt`](https://github.com/BEPb/image_to_prompt) | 49 | P3 | Картинка → промпт (2023, учебный) |
 | [`BEPb/Image_Colorization`](https://github.com/BEPb/Image_Colorization) | 53 | P3 | Раскрашивание ч/б (2023, учебный) |
@@ -306,11 +310,12 @@ Swift/SwiftUI/AppKit, без Electron. Ключевое — ощущение с�
 | [`kaplayjs/kaplay`](https://github.com/kaplayjs/kaplay) | 1.8k | MIT | Для быстрых прототипов мини-игр, не для RTS |
 | [`boardgameio/boardgame.io`](https://github.com/boardgameio/boardgame.io) | 12k | MIT | Не подходит: пошаговые игры, а не RTS в реальном времени |
 
-**Движок-референс из звёзд** (единственный игровой репозиторий, который я зазвездил)
+**Движки-референсы из звёзд**
 
 | Репозиторий | ★ | P | Что взять |
 |---|---|---|---|
 | [`ihhub/fheroes2`](https://github.com/ihhub/fheroes2) | 3.5k | P3 | Пошаговый движок целиком: детерминированный цикл, ИИ на карте, сохранения. GPL-2.0 — только чтение ради идей |
+| [`OpenD2K/opend2k`](https://github.com/OpenD2K/opend2k) | 575 | P2 | Нативный ребилд Dune 2000 (C++, SDL3, не OpenRA): обратная разработка Westwood, кроссплатформа включая мобильные. Своих данных игры нет — читать архитектуру нативной RTS |
 
 ---
 

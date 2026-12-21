@@ -23,7 +23,7 @@
   "full_name": "2noise/ChatTTS",
   "language": "Python",
   "pushed_at": "2026-04-10",
-  "stars": 40034,
+  "stars": 40075,
   "url": "https://github.com/2noise/ChatTTS"
  },
  "affaan-m/ecc": {
@@ -31,8 +31,8 @@
   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
   "full_name": "affaan-m/ECC",
   "language": "JavaScript",
-  "pushed_at": "2026-11-23",
-  "stars": 310141,
+  "pushed_at": "2026-12-21",
+  "stars": 326166,
   "url": "https://github.com/affaan-m/ECC"
  },
  "alirezarezvani/claude-skills": {
@@ -40,8 +40,8 @@
   "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
   "full_name": "alirezarezvani/claude-skills",
   "language": "Python",
-  "pushed_at": "2026-11-23",
-  "stars": 30426,
+  "pushed_at": "2026-12-05",
+  "stars": 31515,
   "url": "https://github.com/alirezarezvani/claude-skills"
  },
  "alishahryar1/free-claude-code": {
@@ -49,8 +49,8 @@
   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
   "full_name": "Alishahryar1/free-claude-code",
   "language": "Python",
-  "pushed_at": "2026-11-24",
-  "stars": 73028,
+  "pushed_at": "2026-12-21",
+  "stars": 81435,
   "url": "https://github.com/Alishahryar1/free-claude-code"
  },
  "andretripol/openghost": {
@@ -58,17 +58,26 @@
   "description": "Open desktop AI agent for Windows, macOS and Linux, written from scratch: its own agent engine, its own browser tooling and its own drawing engine that shows what it explains.",
   "full_name": "ANDRETRIPOL/OpenGhost",
   "language": "JavaScript",
-  "pushed_at": "2026-11-22",
-  "stars": 305,
+  "pushed_at": "2026-12-21",
+  "stars": 593,
   "url": "https://github.com/ANDRETRIPOL/OpenGhost"
+ },
+ "anomalyco/hex": {
+  "archived": false,
+  "description": "Local voice dictation for mac, windows and linux",
+  "full_name": "anomalyco/hex",
+  "language": "Rust",
+  "pushed_at": "2026-12-21",
+  "stars": 11378,
+  "url": "https://github.com/anomalyco/hex"
  },
  "ar13x3/halation": {
   "archived": false,
-  "description": "Design animated gradient backgrounds in your browser: textured glass, liquid surfaces and seamless video loops. Free and open source.",
+  "description": "Design animated gradient backgrounds in your browser (textured glass, liquid surfaces, seamless video loops), and 3D flowers and bouquets to send as a link. Free and open source.",
   "full_name": "AR13X3/halation",
   "language": "JavaScript",
-  "pushed_at": "2026-11-13",
-  "stars": 91,
+  "pushed_at": "2026-12-01",
+  "stars": 105,
   "url": "https://github.com/AR13X3/halation"
  },
  "arahim3/digup": {
@@ -77,7 +86,7 @@
   "full_name": "ARahim3/DigUp",
   "language": "Swift",
   "pushed_at": "2026-10-26",
-  "stars": 6529,
+  "stars": 7117,
   "url": "https://github.com/ARahim3/DigUp"
  },
  "arindam200/awesome-ai-apps": {
@@ -85,8 +94,8 @@
   "description": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases",
   "full_name": "Arindam200/awesome-ai-apps",
   "language": "Python",
-  "pushed_at": "2026-11-16",
-  "stars": 16995,
+  "pushed_at": "2026-12-21",
+  "stars": 17335,
   "url": "https://github.com/Arindam200/awesome-ai-apps"
  },
  "arnabbagxd/brand-building-skills": {
@@ -95,7 +104,7 @@
   "full_name": "arnabbagxd/Brand-building-skills",
   "language": "Shell",
   "pushed_at": "2026-11-06",
-  "stars": 915,
+  "stars": 1019,
   "url": "https://github.com/arnabbagxd/Brand-building-skills"
  },
  "arthurpanhku/docsentinel": {
@@ -103,8 +112,8 @@
   "description": "MCP server for AI agent for cybersecurity: automate assessment of documents, questionnaires & reports. Multi-format parsing, RAG knowledge base,Risks, compliance gaps, remediations.",
   "full_name": "arthurpanhku/DocSentinel",
   "language": "Python",
-  "pushed_at": "2026-11-18",
-  "stars": 90,
+  "pushed_at": "2026-12-09",
+  "stars": 94,
   "url": "https://github.com/arthurpanhku/DocSentinel"
  },
  "asafofer/perch": {
@@ -113,7 +122,7 @@
   "full_name": "asafofer/perch",
   "language": "Swift",
   "pushed_at": "2026-11-16",
-  "stars": 32,
+  "stars": 51,
   "url": "https://github.com/asafofer/perch"
  },
  "ashleve/lightning-hydra-template": {
@@ -122,8 +131,17 @@
   "full_name": "ashleve/lightning-hydra-template",
   "language": "Python",
   "pushed_at": "2026-06-11",
-  "stars": 5396,
+  "stars": 5408,
   "url": "https://github.com/ashleve/lightning-hydra-template"
+ },
+ "axiiom-ru/agents": {
+  "archived": false,
+  "description": "AXIIOM agents canon: working protocol for owner-coordinator-agent teams. Sterile core — project specifics via overlay.",
+  "full_name": "axiiom-ru/agents",
+  "language": "Python",
+  "pushed_at": "2026-12-07",
+  "stars": 7,
+  "url": "https://github.com/axiiom-ru/agents"
  },
  "axiiom-ru/axiiom-ru": {
   "archived": false,
@@ -139,7 +157,7 @@
   "description": "LOVII — официальные документы платформы (оферты, правила) для публикации",
   "full_name": "axiiom-ru/lovii",
   "language": "HTML",
-  "pushed_at": "2026-09-19",
+  "pushed_at": "2026-12-11",
   "stars": 1,
   "url": "https://github.com/axiiom-ru/lovii"
  },
@@ -167,7 +185,7 @@
   "full_name": "bestdeejay-design/agent-skills",
   "language": "Python",
   "pushed_at": "2026-09-11",
-  "stars": 5,
+  "stars": 6,
   "url": "https://github.com/bestdeejay-design/agent-skills"
  },
  "bestdeejay-design/alien-cosmic": {
@@ -185,7 +203,7 @@
   "full_name": "bestdeejay-design/awesome-ai-handbook",
   "language": "HTML",
   "pushed_at": "2026-08-09",
-  "stars": 48,
+  "stars": 49,
   "url": "https://github.com/bestdeejay-design/awesome-ai-handbook"
  },
  "bestdeejay-design/bestdeejay-design": {
@@ -193,7 +211,7 @@
   "description": "GitHub profile of Sergey Kuzyukov — Founder / CDTO / CTO / CPO · 20+ years in IT. FinTech architecture, digital transformation, team building. St. Petersburg, Russia.",
   "full_name": "bestdeejay-design/bestdeejay-design",
   "language": "Python",
-  "pushed_at": "2026-11-19",
+  "pushed_at": "2026-12-21",
   "stars": 4,
   "url": "https://github.com/bestdeejay-design/bestdeejay-design"
  },
@@ -229,7 +247,7 @@
   "description": "LOVII — white-label SaaS-платформа локальных маркетплейсов районов города. Доставка 15–30 мин. White Paper + GitHub Pages (lovii.ru)",
   "full_name": "bestdeejay-design/lovii",
   "language": "HTML",
-  "pushed_at": "2026-11-22",
+  "pushed_at": "2026-12-20",
   "stars": 4,
   "url": "https://github.com/bestdeejay-design/lovii"
  },
@@ -238,7 +256,7 @@
   "description": "LOVII — демо-версия white-label платформы локальных маркетплейсов: интерфейс, дизайн, скриншоты.",
   "full_name": "bestdeejay-design/lovii-demo",
   "language": "JavaScript",
-  "pushed_at": "2026-11-16",
+  "pushed_at": "2026-12-10",
   "stars": 3,
   "url": "https://github.com/bestdeejay-design/lovii-demo"
  },
@@ -283,8 +301,8 @@
   "description": "Get 10X more out of Claude Code, Codex or any coding agent",
   "full_name": "BloopAI/vibe-kanban",
   "language": "Rust",
-  "pushed_at": "2026-11-15",
-  "stars": 28807,
+  "pushed_at": "2026-12-05",
+  "stars": 29067,
   "url": "https://github.com/BloopAI/vibe-kanban"
  },
  "caddyserver/caddy": {
@@ -292,8 +310,8 @@
   "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
   "full_name": "caddyserver/caddy",
   "language": "Go",
-  "pushed_at": "2026-11-24",
-  "stars": 79499,
+  "pushed_at": "2026-12-21",
+  "stars": 80312,
   "url": "https://github.com/caddyserver/caddy"
  },
  "caramaschihg/awesome-ai-agents-2026": {
@@ -302,16 +320,16 @@
   "full_name": "caramaschiHG/awesome-ai-agents-2026",
   "language": "—",
   "pushed_at": "2026-06-10",
-  "stars": 2091,
+  "stars": 2119,
   "url": "https://github.com/caramaschiHG/awesome-ai-agents-2026"
  },
  "clash-verge-rev/clash-verge-rev": {
   "archived": false,
   "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
   "full_name": "clash-verge-rev/clash-verge-rev",
-  "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 160431,
+  "language": "Rust",
+  "pushed_at": "2026-12-21",
+  "stars": 166490,
   "url": "https://github.com/clash-verge-rev/clash-verge-rev"
  },
  "code-yeongyu/oh-my-openagent": {
@@ -319,8 +337,8 @@
   "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
   "full_name": "code-yeongyu/oh-my-openagent",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 71097,
+  "pushed_at": "2026-12-21",
+  "stars": 71619,
   "url": "https://github.com/code-yeongyu/oh-my-openagent"
  },
  "composiohq/awesome-claude-skills": {
@@ -329,7 +347,7 @@
   "full_name": "ComposioHQ/awesome-claude-skills",
   "language": "Python",
   "pushed_at": "2026-09-18",
-  "stars": 80247,
+  "stars": 82021,
   "url": "https://github.com/ComposioHQ/awesome-claude-skills"
  },
  "croffasia/itsaplan": {
@@ -337,8 +355,8 @@
   "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
   "full_name": "croffasia/itsaplan",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 2613,
+  "pushed_at": "2026-12-21",
+  "stars": 3444,
   "url": "https://github.com/croffasia/itsaplan"
  },
  "dajetbro/dajetbro": {
@@ -355,8 +373,8 @@
   "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
   "full_name": "danielmiessler/Fabric",
   "language": "Go",
-  "pushed_at": "2026-11-23",
-  "stars": 44760,
+  "pushed_at": "2026-12-21",
+  "stars": 44999,
   "url": "https://github.com/danielmiessler/Fabric"
  },
  "ddalcu/mlx-serve": {
@@ -364,8 +382,8 @@
   "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
   "full_name": "ddalcu/mlx-serve",
   "language": "Zig",
-  "pushed_at": "2026-11-23",
-  "stars": 2593,
+  "pushed_at": "2026-12-21",
+  "stars": 2941,
   "url": "https://github.com/ddalcu/mlx-serve"
  },
  "deepseek-ai/deepseek-harness": {
@@ -373,8 +391,8 @@
   "description": "DeepSeek Harness: Everything is a Plugin.",
   "full_name": "deepseek-ai/deepseek-harness",
   "language": "TypeScript",
-  "pushed_at": "2026-11-22",
-  "stars": 286529,
+  "pushed_at": "2026-12-17",
+  "stars": 298314,
   "url": "https://github.com/deepseek-ai/deepseek-harness"
  },
  "delbeke/vectorizer": {
@@ -391,8 +409,8 @@
   "description": "A small, fast WebKit browser for macOS, by Office Commun.",
   "full_name": "driceroland/Search",
   "language": "Swift",
-  "pushed_at": "2026-11-24",
-  "stars": 4013,
+  "pushed_at": "2026-12-21",
+  "stars": 4857,
   "url": "https://github.com/driceroland/Search"
  },
  "fishaudio/fish-speech": {
@@ -400,9 +418,18 @@
   "description": "SOTA Open Source TTS",
   "full_name": "fishaudio/fish-speech",
   "language": "Python",
-  "pushed_at": "2026-11-14",
-  "stars": 33851,
+  "pushed_at": "2026-12-07",
+  "stars": 34265,
   "url": "https://github.com/fishaudio/fish-speech"
+ },
+ "flowsint/flowsint": {
+  "archived": false,
+  "description": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
+  "full_name": "flowsint/flowsint",
+  "language": "TypeScript",
+  "pushed_at": "2026-12-12",
+  "stars": 10424,
+  "url": "https://github.com/flowsint/flowsint"
  },
  "gluonfield/enchanted": {
   "archived": false,
@@ -410,7 +437,7 @@
   "full_name": "gluonfield/enchanted",
   "language": "Swift",
   "pushed_at": "2026-07-07",
-  "stars": 6023,
+  "stars": 6032,
   "url": "https://github.com/gluonfield/enchanted"
  },
  "graphify-labs/graphify": {
@@ -418,8 +445,8 @@
   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
   "full_name": "Graphify-Labs/graphify",
   "language": "Python",
-  "pushed_at": "2026-11-24",
-  "stars": 152955,
+  "pushed_at": "2026-12-20",
+  "stars": 163530,
   "url": "https://github.com/Graphify-Labs/graphify"
  },
  "hexgrad/kokoro": {
@@ -428,7 +455,7 @@
   "full_name": "hexgrad/kokoro",
   "language": "JavaScript",
   "pushed_at": "2025-08-06",
-  "stars": 10349,
+  "stars": 10951,
   "url": "https://github.com/hexgrad/kokoro"
  },
  "heydamir/unslop": {
@@ -436,8 +463,8 @@
   "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
   "full_name": "heydamir/unslop",
   "language": "JavaScript",
-  "pushed_at": "2026-11-15",
-  "stars": 21252,
+  "pushed_at": "2026-12-18",
+  "stars": 32539,
   "url": "https://github.com/heydamir/unslop"
  },
  "ihhub/fheroes2": {
@@ -445,8 +472,8 @@
   "description": "fheroes2 is a recreation of Heroes of Might and Magic II game engine",
   "full_name": "ihhub/fheroes2",
   "language": "C++",
-  "pushed_at": "2026-11-24",
-  "stars": 3735,
+  "pushed_at": "2026-12-21",
+  "stars": 3771,
   "url": "https://github.com/ihhub/fheroes2"
  },
  "iina/iina": {
@@ -454,8 +481,8 @@
   "description": "The modern video player for macOS.",
   "full_name": "iina/iina",
   "language": "Swift",
-  "pushed_at": "2026-11-22",
-  "stars": 47270,
+  "pushed_at": "2026-12-20",
+  "stars": 47625,
   "url": "https://github.com/iina/iina"
  },
  "immich-app/immich": {
@@ -463,8 +490,8 @@
   "description": "High performance self-hosted photo and video management solution.",
   "full_name": "immich-app/immich",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 120032,
+  "pushed_at": "2026-12-21",
+  "stars": 123389,
   "url": "https://github.com/immich-app/immich"
  },
  "jaywcjlove/awesome-swift-macos-apps": {
@@ -472,8 +499,8 @@
   "description": "A curated collection of open-source macOS applications built with Swift",
   "full_name": "jaywcjlove/awesome-swift-macos-apps",
   "language": "Swift",
-  "pushed_at": "2026-11-24",
-  "stars": 1825,
+  "pushed_at": "2026-12-21",
+  "stars": 1849,
   "url": "https://github.com/jaywcjlove/awesome-swift-macos-apps"
  },
  "jeffallan/claude-skills": {
@@ -481,17 +508,17 @@
   "description": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
   "full_name": "Jeffallan/claude-skills",
   "language": "Python",
-  "pushed_at": "2026-11-23",
-  "stars": 12509,
+  "pushed_at": "2026-12-20",
+  "stars": 12763,
   "url": "https://github.com/Jeffallan/claude-skills"
  },
  "jgouviergmail/lia-assistant": {
   "archived": false,
-  "description": "Smart multi-agent conversational assistant with LangGraph orchestration, Human-in-the-Loop, enterprise-grade observability, and full i18n support (6 languages)",
+  "description": "Not another agent. Sovereign, self-hosted, anti-black-box AI assistant with emotional memory, complex evolutive personality, proactive routines, manual interfaces with AI on demand, and LIA-to-LIA communication.  Open source, Docker, no subscription.",
   "full_name": "jgouviergmail/LIA-Assistant",
   "language": "Python",
-  "pushed_at": "2026-11-23",
-  "stars": 80,
+  "pushed_at": "2026-12-21",
+  "stars": 88,
   "url": "https://github.com/jgouviergmail/LIA-Assistant"
  },
  "justinwetch/higagentskills": {
@@ -500,7 +527,7 @@
   "full_name": "justinwetch/HIGAgentSkills",
   "language": "Python",
   "pushed_at": "2026-10-17",
-  "stars": 844,
+  "stars": 881,
   "url": "https://github.com/justinwetch/HIGAgentSkills"
  },
  "kepano/clipper-templates": {
@@ -509,7 +536,7 @@
   "full_name": "kepano/clipper-templates",
   "language": "—",
   "pushed_at": "2026-03-13",
-  "stars": 1575,
+  "stars": 1627,
   "url": "https://github.com/kepano/clipper-templates"
  },
  "kepano/defuddle": {
@@ -518,7 +545,7 @@
   "full_name": "kepano/defuddle",
   "language": "TypeScript",
   "pushed_at": "2026-11-21",
-  "stars": 10170,
+  "stars": 10427,
   "url": "https://github.com/kepano/defuddle"
  },
  "kepano/kepano-obsidian": {
@@ -527,7 +554,7 @@
   "full_name": "kepano/kepano-obsidian",
   "language": "—",
   "pushed_at": "2026-01-09",
-  "stars": 6335,
+  "stars": 7327,
   "url": "https://github.com/kepano/kepano-obsidian"
  },
  "kepano/obsidian-minimal": {
@@ -536,7 +563,7 @@
   "full_name": "kepano/obsidian-minimal",
   "language": "CSS",
   "pushed_at": "2026-11-12",
-  "stars": 5738,
+  "stars": 5976,
   "url": "https://github.com/kepano/obsidian-minimal"
  },
  "koda-dernet/side-step": {
@@ -544,8 +571,8 @@
   "description": "The most powerful training scripts for ACE-Step 1.5 including a Command Line Interface, a Terminal Wizard and a Graphical User Interface.",
   "full_name": "koda-dernet/Side-Step",
   "language": "Python",
-  "pushed_at": "2026-09-01",
-  "stars": 168,
+  "pushed_at": "2026-12-20",
+  "stars": 172,
   "url": "https://github.com/koda-dernet/Side-Step"
  },
  "kriptong/litca-ru": {
@@ -553,7 +580,7 @@
   "description": "",
   "full_name": "kriptong/litca-ru",
   "language": "—",
-  "pushed_at": "2026-11-10",
+  "pushed_at": "2026-12-11",
   "stars": 1,
   "url": "https://github.com/kriptong/litca-ru"
  },
@@ -562,8 +589,8 @@
   "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
   "full_name": "langgenius/dify",
   "language": "Python",
-  "pushed_at": "2026-11-24",
-  "stars": 161846,
+  "pushed_at": "2026-12-21",
+  "stars": 163471,
   "url": "https://github.com/langgenius/dify"
  },
  "larashero3-dotcom/lieflat-charts": {
@@ -572,7 +599,7 @@
   "full_name": "larashero3-dotcom/lieflat-charts",
   "language": "HTML",
   "pushed_at": "2026-11-12",
-  "stars": 6983,
+  "stars": 7222,
   "url": "https://github.com/larashero3-dotcom/lieflat-charts"
  },
  "laravel/laravel": {
@@ -580,8 +607,8 @@
   "description": "Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation for your next big idea — freeing you to create without sweating the small things.",
   "full_name": "laravel/laravel",
   "language": "Blade",
-  "pushed_at": "2026-11-23",
-  "stars": 85401,
+  "pushed_at": "2026-12-16",
+  "stars": 85557,
   "url": "https://github.com/laravel/laravel"
  },
  "leepokai/codync": {
@@ -589,17 +616,17 @@
   "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
   "full_name": "leepokai/Codync",
   "language": "Rust",
-  "pushed_at": "2026-11-24",
-  "stars": 2447,
+  "pushed_at": "2026-12-21",
+  "stars": 2766,
   "url": "https://github.com/leepokai/Codync"
  },
  "librephotos/librephotos": {
   "archived": false,
   "description": "A self-hosted open source photo management service.",
   "full_name": "LibrePhotos/librephotos",
-  "language": "Python",
-  "pushed_at": "2026-11-24",
-  "stars": 8183,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-21",
+  "stars": 8245,
   "url": "https://github.com/LibrePhotos/librephotos"
  },
  "lidge-jun/opencodex": {
@@ -607,8 +634,8 @@
   "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
   "full_name": "lidge-jun/opencodex",
   "language": "TypeScript",
-  "pushed_at": "2026-11-22",
-  "stars": 18735,
+  "pushed_at": "2026-12-21",
+  "stars": 19161,
   "url": "https://github.com/lidge-jun/opencodex"
  },
  "lightricks/ltx-2": {
@@ -617,7 +644,7 @@
   "full_name": "Lightricks/LTX-2",
   "language": "Python",
   "pushed_at": "2026-11-24",
-  "stars": 10381,
+  "stars": 10763,
   "url": "https://github.com/Lightricks/LTX-2"
  },
  "lipku/livetalking": {
@@ -625,8 +652,8 @@
   "description": "Real time interactive streaming digital human",
   "full_name": "lipku/LiveTalking",
   "language": "Python",
-  "pushed_at": "2026-10-20",
-  "stars": 11116,
+  "pushed_at": "2026-12-17",
+  "stars": 12071,
   "url": "https://github.com/lipku/LiveTalking"
  },
  "lovii-tech/lovii-admin": {
@@ -634,7 +661,7 @@
   "description": "",
   "full_name": "lovii-tech/lovii-admin",
   "language": "PHP",
-  "pushed_at": "2026-11-23",
+  "pushed_at": "2026-12-21",
   "stars": 1,
   "url": "https://github.com/lovii-tech/lovii-admin"
  },
@@ -643,7 +670,7 @@
   "description": "",
   "full_name": "lovii-tech/lovii-app",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
+  "pushed_at": "2026-12-21",
   "stars": 1,
   "url": "https://github.com/lovii-tech/lovii-app"
  },
@@ -652,7 +679,7 @@
   "description": "",
   "full_name": "lovii-tech/lovii-b2b",
   "language": "PHP",
-  "pushed_at": "2026-11-23",
+  "pushed_at": "2026-12-17",
   "stars": 1,
   "url": "https://github.com/lovii-tech/lovii-b2b"
  },
@@ -661,7 +688,7 @@
   "description": "",
   "full_name": "lovii-tech/lovii-core",
   "language": "PHP",
-  "pushed_at": "2026-11-23",
+  "pushed_at": "2026-12-21",
   "stars": 1,
   "url": "https://github.com/lovii-tech/lovii-core"
  },
@@ -670,7 +697,7 @@
   "description": "Epistemic decision ledger: append-only event log with evidence-gated trust, deterministic Tessera projection, and a human control room. TypeScript + Cloudflare Workers.",
   "full_name": "mazze93/stratum",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
+  "pushed_at": "2026-12-17",
   "stars": 2,
   "url": "https://github.com/mazze93/stratum"
  },
@@ -679,17 +706,17 @@
   "description": "18 Lessons to Get Started Building AI Agents",
   "full_name": "microsoft/ai-agents-for-beginners",
   "language": "Jupyter Notebook",
-  "pushed_at": "2026-11-17",
-  "stars": 80907,
+  "pushed_at": "2026-12-19",
+  "stars": 83772,
   "url": "https://github.com/microsoft/ai-agents-for-beginners"
  },
  "mnfst/awesome-free-llm-apis": {
   "archived": false,
-  "description": "List of Permanent Free LLM API  (API Keys)",
+  "description": "List of Permanent Free LLM APIs  (API Keys)",
   "full_name": "mnfst/awesome-free-llm-apis",
   "language": "JavaScript",
-  "pushed_at": "2026-11-24",
-  "stars": 14113,
+  "pushed_at": "2026-12-21",
+  "stars": 15611,
   "url": "https://github.com/mnfst/awesome-free-llm-apis"
  },
  "modernrelay/omnigraph": {
@@ -697,8 +724,8 @@
   "description": "Object-storage native graph database with branching and typed ontology",
   "full_name": "ModernRelay/omnigraph",
   "language": "Rust",
-  "pushed_at": "2026-11-24",
-  "stars": 3259,
+  "pushed_at": "2026-12-21",
+  "stars": 3588,
   "url": "https://github.com/ModernRelay/omnigraph"
  },
  "msitarzewski/agency-agents": {
@@ -706,8 +733,8 @@
   "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
   "full_name": "msitarzewski/agency-agents",
   "language": "Shell",
-  "pushed_at": "2026-11-09",
-  "stars": 170067,
+  "pushed_at": "2026-12-20",
+  "stars": 177157,
   "url": "https://github.com/msitarzewski/agency-agents"
  },
  "multica-ai/andrej-karpathy-skills": {
@@ -716,7 +743,7 @@
   "full_name": "multica-ai/andrej-karpathy-skills",
   "language": "—",
   "pushed_at": "2026-04-20",
-  "stars": 235498,
+  "stars": 242406,
   "url": "https://github.com/multica-ai/andrej-karpathy-skills"
  },
  "myshell-ai/openvoice": {
@@ -725,7 +752,7 @@
   "full_name": "myshell-ai/OpenVoice",
   "language": "Python",
   "pushed_at": "2025-04-19",
-  "stars": 38318,
+  "stars": 38463,
   "url": "https://github.com/myshell-ai/OpenVoice"
  },
  "net-merge/net-merge": {
@@ -733,8 +760,8 @@
   "description": "Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers",
   "full_name": "net-merge/net-merge",
   "language": "Go",
-  "pushed_at": "2026-11-09",
-  "stars": 3553,
+  "pushed_at": "2026-12-15",
+  "stars": 5163,
   "url": "https://github.com/net-merge/net-merge"
  },
  "neurocyte/flow": {
@@ -742,8 +769,8 @@
   "description": "Flow Control: a programmer's text editor",
   "full_name": "neurocyte/flow",
   "language": "Zig",
-  "pushed_at": "2026-11-24",
-  "stars": 2563,
+  "pushed_at": "2026-12-19",
+  "stars": 2592,
   "url": "https://github.com/neurocyte/flow"
  },
  "nexu-io/html-video": {
@@ -752,7 +779,7 @@
   "full_name": "nexu-io/html-video",
   "language": "HTML",
   "pushed_at": "2026-11-17",
-  "stars": 4918,
+  "stars": 5045,
   "url": "https://github.com/nexu-io/html-video"
  },
  "nexu-io/open-design": {
@@ -760,8 +787,8 @@
   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
   "full_name": "nexu-io/open-design",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 109308,
+  "pushed_at": "2026-12-21",
+  "stars": 113012,
   "url": "https://github.com/nexu-io/open-design"
  },
  "nick-vels/skills": {
@@ -770,7 +797,7 @@
   "full_name": "nick-vels/skills",
   "language": "HTML",
   "pushed_at": "2026-11-05",
-  "stars": 623,
+  "stars": 655,
   "url": "https://github.com/nick-vels/skills"
  },
  "nirdiamant/agents-towards-production": {
@@ -779,7 +806,7 @@
   "full_name": "NirDiamant/agents-towards-production",
   "language": "Jupyter Notebook",
   "pushed_at": "2026-11-15",
-  "stars": 21948,
+  "stars": 22141,
   "url": "https://github.com/NirDiamant/agents-towards-production"
  },
  "nirdiamant/rag_techniques": {
@@ -788,7 +815,7 @@
   "full_name": "NirDiamant/RAG_Techniques",
   "language": "Jupyter Notebook",
   "pushed_at": "2026-11-02",
-  "stars": 30531,
+  "stars": 30811,
   "url": "https://github.com/NirDiamant/RAG_Techniques"
  },
  "nutlope/hallmark": {
@@ -797,7 +824,7 @@
   "full_name": "Nutlope/hallmark",
   "language": "CSS",
   "pushed_at": "2026-11-11",
-  "stars": 60507,
+  "stars": 71863,
   "url": "https://github.com/Nutlope/hallmark"
  },
  "oauth2-proxy/oauth2-proxy": {
@@ -805,8 +832,8 @@
   "description": "A reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more identity providers.",
   "full_name": "oauth2-proxy/oauth2-proxy",
   "language": "Go",
-  "pushed_at": "2026-11-24",
-  "stars": 15404,
+  "pushed_at": "2026-12-21",
+  "stars": 15507,
   "url": "https://github.com/oauth2-proxy/oauth2-proxy"
  },
  "obsidianmd/jsoncanvas": {
@@ -814,8 +841,8 @@
   "description": "An open file format for infinite canvas data.",
   "full_name": "obsidianmd/jsoncanvas",
   "language": "JavaScript",
-  "pushed_at": "2026-07-24",
-  "stars": 3946,
+  "pushed_at": "2026-12-08",
+  "stars": 4124,
   "url": "https://github.com/obsidianmd/jsoncanvas"
  },
  "obsidianmd/obsidian-clipper": {
@@ -823,8 +850,8 @@
   "description": "Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.",
   "full_name": "obsidianmd/obsidian-clipper",
   "language": "TypeScript",
-  "pushed_at": "2026-11-23",
-  "stars": 5649,
+  "pushed_at": "2026-11-29",
+  "stars": 5929,
   "url": "https://github.com/obsidianmd/obsidian-clipper"
  },
  "obsidianmd/obsidian-developer-docs": {
@@ -832,8 +859,8 @@
   "description": "",
   "full_name": "obsidianmd/obsidian-developer-docs",
   "language": "JavaScript",
-  "pushed_at": "2026-11-24",
-  "stars": 577,
+  "pushed_at": "2026-12-20",
+  "stars": 583,
   "url": "https://github.com/obsidianmd/obsidian-developer-docs"
  },
  "obsidianmd/obsidian-help": {
@@ -841,8 +868,8 @@
   "description": "Help documentation for Obsidian.",
   "full_name": "obsidianmd/obsidian-help",
   "language": "JavaScript",
-  "pushed_at": "2026-11-19",
-  "stars": 2027,
+  "pushed_at": "2026-12-14",
+  "stars": 2133,
   "url": "https://github.com/obsidianmd/obsidian-help"
  },
  "obsidianmd/obsidian-importer": {
@@ -850,8 +877,8 @@
   "description": "Convert your data to Markdown files you can use in Obsidian. Works with Apple Notes, OneNote, Evernote, Notion, Google Keep, and many other formats.",
   "full_name": "obsidianmd/obsidian-importer",
   "language": "TypeScript",
-  "pushed_at": "2026-11-12",
-  "stars": 1839,
+  "pushed_at": "2026-11-29",
+  "stars": 1969,
   "url": "https://github.com/obsidianmd/obsidian-importer"
  },
  "obsidianmd/obsidian-skills": {
@@ -859,8 +886,8 @@
   "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
   "full_name": "obsidianmd/obsidian-skills",
   "language": "Shell",
-  "pushed_at": "2026-11-20",
-  "stars": 53642,
+  "pushed_at": "2026-12-14",
+  "stars": 59515,
   "url": "https://github.com/obsidianmd/obsidian-skills"
  },
  "obsproject/obs-studio": {
@@ -868,8 +895,8 @@
   "description": "OBS Studio - Free and open source software for live streaming and screen recording",
   "full_name": "obsproject/obs-studio",
   "language": "C",
-  "pushed_at": "2026-11-23",
-  "stars": 80037,
+  "pushed_at": "2026-12-19",
+  "stars": 81387,
   "url": "https://github.com/obsproject/obs-studio"
  },
  "openbmb/minicpm-v": {
@@ -877,17 +904,26 @@
   "description": "See, hear, and interact on your local devices.",
   "full_name": "OpenBMB/MiniCPM-V",
   "language": "Python",
-  "pushed_at": "2026-11-09",
-  "stars": 27189,
+  "pushed_at": "2026-11-27",
+  "stars": 27286,
   "url": "https://github.com/OpenBMB/MiniCPM-V"
+ },
+ "opend2k/opend2k": {
+  "archived": false,
+  "description": "Native open-source rebuild of Dune 2000 (1998) for macOS, Windows, Linux, Android and iOS — not OpenRA; needs your own game data",
+  "full_name": "OpenD2K/opend2k",
+  "language": "C++",
+  "pushed_at": "2026-12-19",
+  "stars": 575,
+  "url": "https://github.com/OpenD2K/opend2k"
  },
  "pascalorg/editor": {
   "archived": false,
   "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
   "full_name": "pascalorg/editor",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 25723,
+  "pushed_at": "2026-12-21",
+  "stars": 26608,
   "url": "https://github.com/pascalorg/editor"
  },
  "patch-gg/pixelfx": {
@@ -896,7 +932,7 @@
   "full_name": "patch-gg/pixelfx",
   "language": "JavaScript",
   "pushed_at": "2026-11-13",
-  "stars": 9040,
+  "stars": 13570,
   "url": "https://github.com/patch-gg/pixelfx"
  },
  "patchy631/ai-engineering-hub": {
@@ -905,7 +941,7 @@
   "full_name": "patchy631/ai-engineering-hub",
   "language": "Jupyter Notebook",
   "pushed_at": "2026-11-01",
-  "stars": 42110,
+  "stars": 42481,
   "url": "https://github.com/patchy631/ai-engineering-hub"
  },
  "pawelmalak/flame": {
@@ -914,7 +950,7 @@
   "full_name": "pawelmalak/flame",
   "language": "TypeScript",
   "pushed_at": "2026-06-25",
-  "stars": 6687,
+  "stars": 6703,
   "url": "https://github.com/pawelmalak/flame"
  },
  "photoprism/photoprism": {
@@ -922,8 +958,8 @@
   "description": "AI-Powered Photos App 🌈💎✨",
   "full_name": "photoprism/photoprism",
   "language": "Go",
-  "pushed_at": "2026-11-24",
-  "stars": 40474,
+  "pushed_at": "2026-12-20",
+  "stars": 40567,
   "url": "https://github.com/photoprism/photoprism"
  },
  "presenton/presenton": {
@@ -931,8 +967,8 @@
   "description": "Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)",
   "full_name": "presenton/presenton",
   "language": "TypeScript",
-  "pushed_at": "2026-11-23",
-  "stars": 12049,
+  "pushed_at": "2026-12-21",
+  "stars": 12395,
   "url": "https://github.com/presenton/presenton"
  },
  "punkpeye/awesome-mcp-servers": {
@@ -940,8 +976,8 @@
   "description": "A collection of MCP servers.",
   "full_name": "punkpeye/awesome-mcp-servers",
   "language": "—",
-  "pushed_at": "2026-11-24",
-  "stars": 98465,
+  "pushed_at": "2026-12-16",
+  "stars": 99443,
   "url": "https://github.com/punkpeye/awesome-mcp-servers"
  },
  "purpledoubled/locally-uncensored": {
@@ -949,8 +985,8 @@
   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
   "full_name": "PurpleDoubleD/locally-uncensored",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 4671,
+  "pushed_at": "2026-12-20",
+  "stars": 10041,
   "url": "https://github.com/PurpleDoubleD/locally-uncensored"
  },
  "qwenlm/qwen-image": {
@@ -959,7 +995,7 @@
   "full_name": "QwenLM/Qwen-Image",
   "language": "Python",
   "pushed_at": "2026-02-10",
-  "stars": 8495,
+  "stars": 8556,
   "url": "https://github.com/QwenLM/Qwen-Image"
  },
  "razzant/claudexor": {
@@ -967,18 +1003,9 @@
   "description": "Multi-harness control plane for Claude Code, Codex, Cursor, and OpenCode: quota-aware rotation across multiple Claude/Codex subscriptions, shared thread context, and cross-model review.",
   "full_name": "razzant/claudexor",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 528,
+  "pushed_at": "2026-12-21",
+  "stars": 548,
   "url": "https://github.com/razzant/claudexor"
- },
- "reconurge/flowsint": {
-  "archived": false,
-  "description": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
-  "full_name": "reconurge/flowsint",
-  "language": "TypeScript",
-  "pushed_at": "2026-10-18",
-  "stars": 10248,
-  "url": "https://github.com/reconurge/flowsint"
  },
  "resemble-ai/chatterbox": {
   "archived": false,
@@ -986,7 +1013,7 @@
   "full_name": "resemble-ai/chatterbox",
   "language": "Python",
   "pushed_at": "2026-11-04",
-  "stars": 28076,
+  "stars": 29074,
   "url": "https://github.com/resemble-ai/chatterbox"
  },
  "rucorp/accounts": {
@@ -994,7 +1021,7 @@
   "description": "Связка профилей: GitHub-аккаунты, почты-хабы, SSH, орг rucorp",
   "full_name": "rucorp/accounts",
   "language": "Python",
-  "pushed_at": "2026-11-23",
+  "pushed_at": "2026-12-07",
   "stars": 1,
   "url": "https://github.com/rucorp/accounts"
  },
@@ -1012,9 +1039,18 @@
   "description": "Mock bank acquiring & fiscal (OFD) services to test payment integrations against official provider protocols — T-Bank, YooKassa, ATOL, Alfa-Bank, Sber, VTB, OFD Ferma, Perviy OFD, Kontur.OFD, Taxcom. Zero-dependency Node, OpenAPI 3.1, multi-tenant sandboxes.",
   "full_name": "rucorp/mock-services",
   "language": "JavaScript",
-  "pushed_at": "2026-11-06",
-  "stars": 8,
+  "pushed_at": "2026-12-01",
+  "stars": 11,
   "url": "https://github.com/rucorp/mock-services"
+ },
+ "rymdimperiet/duopane": {
+  "archived": false,
+  "description": "a vibecoded blend of double commander and fman",
+  "full_name": "rymdimperiet/duopane",
+  "language": "Rust",
+  "pushed_at": "2026-12-20",
+  "stars": 2,
+  "url": "https://github.com/rymdimperiet/duopane"
  },
  "shaikhwarsi/free-ai-tools": {
   "archived": false,
@@ -1022,7 +1058,7 @@
   "full_name": "ShaikhWarsi/free-ai-tools",
   "language": "TypeScript",
   "pushed_at": "2026-10-11",
-  "stars": 1118,
+  "stars": 1154,
   "url": "https://github.com/ShaikhWarsi/free-ai-tools"
  },
  "shubhamsaboo/awesome-llm-apps": {
@@ -1030,8 +1066,8 @@
   "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
   "full_name": "Shubhamsaboo/awesome-llm-apps",
   "language": "Python",
-  "pushed_at": "2026-11-18",
-  "stars": 145596,
+  "pushed_at": "2026-12-21",
+  "stars": 148785,
   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
  },
  "signerless/llm-checker": {
@@ -1039,8 +1075,8 @@
   "description": "Advanced CLI tool that scans your hardware and tells you exactly which LLM or sLLM models you can run locally, with full Ollama integration.",
   "full_name": "signerless/llm-checker",
   "language": "JavaScript",
-  "pushed_at": "2026-11-23",
-  "stars": 3075,
+  "pushed_at": "2026-11-30",
+  "stars": 3106,
   "url": "https://github.com/signerless/llm-checker"
  },
  "slavakurilyak/awesome-ai-agents": {
@@ -1048,26 +1084,35 @@
   "description": "Awesome list of 300+ agentic AI resources",
   "full_name": "slavakurilyak/awesome-ai-agents",
   "language": "Go",
-  "pushed_at": "2026-10-04",
-  "stars": 2958,
+  "pushed_at": "2026-12-21",
+  "stars": 3115,
   "url": "https://github.com/slavakurilyak/awesome-ai-agents"
+ },
+ "sliverfold/llm-manager": {
+  "archived": false,
+  "description": "Web dashboard to run your whole local LLM stack: manage vLLM, llama.cpp, Ollama, LM Studio and Strata services, one-click installers, live GPU/VRAM monitor (AMD ROCm + NVIDIA), LiteLLM gateway, browser chat and benchmarks. Linux + Windows.",
+  "full_name": "SliverFold/LLM-Manager",
+  "language": "Python",
+  "pushed_at": "2026-12-21",
+  "stars": 19,
+  "url": "https://github.com/SliverFold/LLM-Manager"
  },
  "swivid/f5-tts": {
   "archived": false,
   "description": "Official code for \"F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching\"",
   "full_name": "SWivid/F5-TTS",
   "language": "Python",
-  "pushed_at": "2026-11-03",
-  "stars": 15651,
+  "pushed_at": "2026-12-18",
+  "stars": 15792,
   "url": "https://github.com/SWivid/F5-TTS"
  },
  "t8y2/dbx": {
   "archived": false,
-  "description": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+  "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
   "full_name": "t8y2/dbx",
   "language": "Rust",
-  "pushed_at": "2026-11-24",
-  "stars": 31321,
+  "pushed_at": "2026-12-21",
+  "stars": 34190,
   "url": "https://github.com/t8y2/dbx"
  },
  "talilard1/kolib": {
@@ -1075,8 +1120,8 @@
   "description": "",
   "full_name": "Talilard1/KoLib",
   "language": "Kotlin",
-  "pushed_at": "2026-11-20",
-  "stars": 6,
+  "pushed_at": "2026-12-21",
+  "stars": 7,
   "url": "https://github.com/Talilard1/KoLib"
  },
  "tencent-hunyuan/hy3": {
@@ -1085,7 +1130,7 @@
   "full_name": "Tencent-Hunyuan/Hy3",
   "language": "Python",
   "pushed_at": "2026-07-17",
-  "stars": 677,
+  "stars": 681,
   "url": "https://github.com/Tencent-Hunyuan/Hy3"
  },
  "thedaviddias/front-end-checklist": {
@@ -1093,8 +1138,8 @@
   "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
   "full_name": "thedaviddias/Front-End-Checklist",
   "language": "MDX",
-  "pushed_at": "2026-10-31",
-  "stars": 74808,
+  "pushed_at": "2026-12-06",
+  "stars": 75065,
   "url": "https://github.com/thedaviddias/Front-End-Checklist"
  },
  "thesysdev/openui": {
@@ -1102,8 +1147,8 @@
   "description": "The Open Standard for Generative UI",
   "full_name": "thesysdev/openui",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 15483,
+  "pushed_at": "2026-12-21",
+  "stars": 24737,
   "url": "https://github.com/thesysdev/openui"
  },
  "tonyl1u/nano-ai": {
@@ -1112,7 +1157,7 @@
   "full_name": "TonyL1u/nano-ai",
   "language": "TypeScript",
   "pushed_at": "2026-04-29",
-  "stars": 188,
+  "stars": 203,
   "url": "https://github.com/TonyL1u/nano-ai"
  },
  "trycompai/crm": {
@@ -1121,7 +1166,7 @@
   "full_name": "trycompai/crm",
   "language": "TypeScript",
   "pushed_at": "2026-11-01",
-  "stars": 12269,
+  "stars": 12508,
   "url": "https://github.com/trycompai/crm"
  },
  "tw93/mole": {
@@ -1129,8 +1174,8 @@
   "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
   "full_name": "tw93/Mole",
   "language": "Shell",
-  "pushed_at": "2026-11-24",
-  "stars": 76083,
+  "pushed_at": "2026-12-21",
+  "stars": 78716,
   "url": "https://github.com/tw93/Mole"
  },
  "vava-nessa/free-coding-models": {
@@ -1138,8 +1183,8 @@
   "description": "Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time",
   "full_name": "vava-nessa/free-coding-models",
   "language": "HTML",
-  "pushed_at": "2026-11-23",
-  "stars": 2948,
+  "pushed_at": "2026-12-21",
+  "stars": 3007,
   "url": "https://github.com/vava-nessa/free-coding-models"
  },
  "veloxbase/veloxdb": {
@@ -1147,8 +1192,8 @@
   "description": "Database management, built for developers",
   "full_name": "veloxbase/veloxdb",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 931,
+  "pushed_at": "2026-12-08",
+  "stars": 943,
   "url": "https://github.com/veloxbase/veloxdb"
  },
  "vercel-labs/agent-browser": {
@@ -1156,8 +1201,8 @@
   "description": "Browser automation CLI for AI agents",
   "full_name": "vercel-labs/agent-browser",
   "language": "Rust",
-  "pushed_at": "2026-11-24",
-  "stars": 53775,
+  "pushed_at": "2026-12-21",
+  "stars": 56635,
   "url": "https://github.com/vercel-labs/agent-browser"
  },
  "xiaomimimo/mimo-code": {
@@ -1165,8 +1210,8 @@
   "description": "MiMo Code: Where Models and Agents Co-Evolve",
   "full_name": "XiaomiMiMo/MiMo-Code",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 13795,
+  "pushed_at": "2026-12-21",
+  "stars": 13815,
   "url": "https://github.com/XiaomiMiMo/MiMo-Code"
  },
  "xiaomimimo/mimo-v2-flash": {
@@ -1174,8 +1219,8 @@
   "description": "MiMo-V2-Flash: Efficient Reasoning, Coding, and Agentic Foundation Model",
   "full_name": "XiaomiMiMo/MiMo-V2-Flash",
   "language": "—",
-  "pushed_at": "2026-10-29",
-  "stars": 1405,
+  "pushed_at": "2026-12-01",
+  "stars": 1402,
   "url": "https://github.com/XiaomiMiMo/MiMo-V2-Flash"
  },
  "youmind-openlab/ai-image-prompts-skill": {
@@ -1183,8 +1228,8 @@
   "description": "AI Image Prompts — 10,000+ curated prompts for any model. Works with Nano Banana Pro, Nano Banana 2, Seedream 5.0, GPT Image 1.5, Midjourney, DALL-E, Flux, Stable Diffusion, and more.",
   "full_name": "YouMind-OpenLab/ai-image-prompts-skill",
   "language": "TypeScript",
-  "pushed_at": "2026-11-24",
-  "stars": 1408,
+  "pushed_at": "2026-11-28",
+  "stars": 1440,
   "url": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill"
  },
  "zai-org/glm-image": {
@@ -1193,7 +1238,7 @@
   "full_name": "zai-org/GLM-Image",
   "language": "Python",
   "pushed_at": "2026-03-20",
-  "stars": 1090,
+  "stars": 1104,
   "url": "https://github.com/zai-org/GLM-Image"
  },
  "zai-org/glm-skills": {
@@ -1202,7 +1247,7 @@
   "full_name": "zai-org/GLM-skills",
   "language": "Python",
   "pushed_at": "2026-04-15",
-  "stars": 479,
+  "stars": 482,
   "url": "https://github.com/zai-org/GLM-skills"
  }
 }
