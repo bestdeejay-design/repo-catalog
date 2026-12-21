@@ -1,6 +1,6 @@
 # Канбан каталога
 
-> Собрано автоматически: 2026-12-21 15:31. Руками не править — перезапишется.
+> Собрано автоматически: 2026-12-21 18:14. Руками не править — перезапишется.
 > Карточка = репозиторий. Колонка = стадия. Источник правды — `TASKS.md`
 > (приоритеты), `OPTIONS.md` (кандидаты), `STARS-ARCHIVE.md` (архив).
 
@@ -8,7 +8,7 @@
 `P2` — референс, `P3` — полка. Ставишь звезду новому репозиторию — его подхватит
 плановая сверка и положит в нужную колонку.
 
-## 🚀 Беру в работу (P1) — 27
+## 🚀 Беру в работу (P1) — 29
 
 | Репозиторий | ★ | Трек | Что взять |
 |---|---|---|---|
@@ -25,11 +25,13 @@
 | [`signerless/llm-checker`](https://github.com/signerless/llm-checker) | 3k | Центр агентов | CLI сканирует железо и говорит, какие модели потянет. Не гадать — померить |
 | [`NirDiamant/agents-towards-production`](https://github.com/NirDiamant/agents-towards-production) | 22k | Центр агентов | Курс до прода: память, observability, guardrails — ровно то, чего не хватает центру |
 | [`multica-ai/andrej-karpathy-skills`](https://github.com/multica-ai/andrej-karpathy-skills) | 235k | Центр агентов | Один короткий файл правил вместо простыни: каждая строка — конкретная ошибка LLM в коде. … |
+| [`axiiom-ru/agents`](https://github.com/axiiom-ru/agents) | 7 | Центр агентов | Свой канон «владелец — координатор — агенты»: стерильное ядро + проектный оверлей `projec… |
 | [`asafofer/perch`](https://github.com/asafofer/perch) | 21 | macOS | Нотч-UI, статусы агентов, approve/deny, возврат в сессию. Swift 6 + Tests — читаемый обра… |
 | [`tw93/Mole`](https://github.com/tw93/Mole) | 72k | macOS | UX безопасной деструктивной утилиты: dry-run, предпросмотр, лог. Плюс open-core модель |
 | [`jaywcjlove/awesome-swift-macos-apps`](https://github.com/jaywcjlove/awesome-swift-macos-apps) | 1.8k | macOS | Карта рынка и доноры кода для Dajet-семейства |
 | [`driceroland/Search`](https://github.com/driceroland/Search) | 2.6k | macOS | База `dajet-browser`: минимум кода для нормального WebKit-браузера |
 | [`ARahim3/DigUp`](https://github.com/ARahim3/DigUp) | 5.3k | macOS | On-device поиск по содержимому файлов — upstream моего `DigUp` |
+| [`anomalyco/hex`](https://github.com/anomalyco/hex) | 11.4k | macOS | Локальная диктовка офлайн: удержал клавишу — наговорил — текст в активном окне; Rust-ядро… |
 | [`trycompai/crm`](https://github.com/trycompai/crm) | 12k | LOVII CRM | `apps/agent/agent/tools/` (24 инструмента), `skills/evidence.md`, `identity-matching.md`,… |
 | [`croffasia/itsaplan`](https://github.com/croffasia/itsaplan) | 1.7k | LOVII CRM | Роли/права агента, назначение задач, REST + webhooks + MCP. Только чтение (AGPL) |
 | [`rucorp/mock-services`](https://github.com/rucorp/mock-services) | 6 | LOVII CRM | Моки банковского эквайринга и ОФД: тестировать оплату без реальных ключей |
@@ -41,7 +43,7 @@
 | [`bestdeejay-design/alien-cosmic-dist`](https://github.com/bestdeejay-design/alien-cosmic-dist) | 1 | Игры | Приватный дом разработки: исходники, история, ресерчи, симы |
 
 
-## 📚 Референс (P2) — 55
+## 📚 Референс (P2) — 57
 
 | Репозиторий | ★ | Трек | Что взять |
 |---|---|---|---|
@@ -78,7 +80,7 @@
 | [`t8y2/dbx`](https://github.com/t8y2/dbx) | 27k | macOS | «Маленький нативный клиент» на Rust: 25 МБ против гигантов |
 | [`veloxbase/veloxdb`](https://github.com/veloxbase/veloxdb) | 828 | macOS | Та же ниша, что dbx, но Rust + Tauri 2: 13 СУБД, дерево подключений, SQL-редактор, грид. … |
 | [`bestdeejay-design/sweet-no-sleep`](https://github.com/bestdeejay-design/sweet-no-sleep) | 7 | macOS | Свой menu bar pet — база для будущих утилит в трее |
-| [`reconurge/flowsint`](https://github.com/reconurge/flowsint) | 9.9k | LOVII CRM | Граф связей и визуальное расследование — антифрод, связи заведений/клиентов |
+| [`flowsint/flowsint`](https://github.com/flowsint/flowsint) | 10.4k | LOVII CRM | Граф связей и визуальное расследование — антифрод, связи заведений/клиентов (репозиторий … |
 | [`presenton/presenton`](https://github.com/presenton/presenton) | 11k | LOVII CRM | Документ → презентация, self-hosted, с API. КП и отчёты для клиентов |
 | [`oauth2-proxy/oauth2-proxy`](https://github.com/oauth2-proxy/oauth2-proxy) | 15k | LOVII CRM | Закрыть внутренние сервисы логином без написания auth |
 | [`caddyserver/caddy`](https://github.com/caddyserver/caddy) | 78k | LOVII CRM | HTTPS/деплой self-hosted: один бинарь, сертификаты сами |
@@ -88,6 +90,7 @@
 | [`ModernRelay/omnigraph`](https://github.com/ModernRelay/omnigraph) | 1.7k | LOVII CRM | Ветка на агента + three-way merge + политика на каждую запись: подтверждение встроено в с… |
 | [`koda-dernet/Side-Step`](https://github.com/koda-dernet/Side-Step) | 159 | Прочее | Обучение/инференс ACE-Step 1.5: своя генерация музыки для `dajet` и `joer` |
 | [`OpenBMB/MiniCPM-V`](https://github.com/OpenBMB/MiniCPM-V) | 27k | Прочее | On-device зрение/речь: 35B-A3B MoE и 1B, 3 ГБ памяти на телефоне. Локальный «глаз» прилож… |
+| [`SliverFold/LLM-Manager`](https://github.com/SliverFold/LLM-Manager) | 19 | Прочее | Веб-панель локального LLM-стека: vLLM / llama.cpp / Ollama / LM Studio, LiteLLM-шлюз, мон… |
 | [`laravel/laravel`](https://github.com/laravel/laravel) | 85k | Прочее | Заготовка под PHP-проекты (`basedata`, `lovii-tech`) |
 | [`hexgrad/kokoro`](https://github.com/hexgrad/kokoro) | 9.7k | Прочее | 82M TTS на CPU, веса Apache, `pip install` — самый дешёвый офлайн-голос в приложении |
 | [`resemble-ai/chatterbox`](https://github.com/resemble-ai/chatterbox) | 27k | Прочее | Nano 110M: 3× реального времени на 8 ядрах CPU, теги `[laugh]`/`[cough]`. Голос агента бе… |
@@ -100,9 +103,10 @@
 | [`immich-app/immich`](https://github.com/immich-app/immich) | 120k | Прочее | Свой фотоархив вместо облака + образцовая архитектура «мобильный клиент + сервер + фонова… |
 | [`patch-gg/pixelfx`](https://github.com/patch-gg/pixelfx) | 9k | Прочее | 244 canvas-эффекта + скилл собрать свой — взрывы и вспышки для `alien-cosmic` (трек E) |
 | [`bestdeejay-design/terran-rts`](https://github.com/bestdeejay-design/terran-rts) | 0 | Игры | Отдельный полигон стиля StarCraft на Canvas — не часть alien-cosmic |
+| [`OpenD2K/opend2k`](https://github.com/OpenD2K/opend2k) | 575 | Игры | Нативный ребилд Dune 2000 (C++, SDL3, не OpenRA): обратная разработка Westwood, кроссплат… |
 
 
-## 🗂 На полке (P3) — 50
+## 🗂 На полке (P3) — 51
 
 | Репозиторий | ★ | Трек | Что взять |
 |---|---|---|---|
@@ -118,6 +122,7 @@
 | [`obsproject/obs-studio`](https://github.com/obsproject/obs-studio) | 78k | macOS | Захват экрана/стриминг: справочник, если понадобится запись |
 | [`dajetbro/dajetbro`](https://github.com/dajetbro/dajetbro) | 1 | macOS | Свой профиль бренда Dajet |
 | [`iina/iina`](https://github.com/iina/iina) | 47k | macOS | Нативный плеер поверх mpv: интеграция медиаядра, меню, настройки — референс для `dajet` |
+| [`rymdimperiet/duopane`](https://github.com/rymdimperiet/duopane) | 2 | macOS | Двухпанельный файловый менеджер на Rust (смесь Double Commander и fman). Маленький «вайбк… |
 | [`pawelmalak/flame`](https://github.com/pawelmalak/flame) | 6.6k | LOVII CRM | Внутренний портал со ссылками на сервисы |
 | [`bestdeejay-design/lovii-demo`](https://github.com/bestdeejay-design/lovii-demo) | 3 | LOVII CRM | Демо для клиентов |
 | [`axiiom-ru/lovii`](https://github.com/axiiom-ru/lovii) | 1 | LOVII CRM | Документы для публикации |
@@ -200,4 +205,4 @@ _пусто_
 
 ---
 
-Всего в каталоге: **132** · кандидатов: **17** · в архиве: **0**
+Всего в каталоге: **137** · кандидатов: **17** · в архиве: **0**
