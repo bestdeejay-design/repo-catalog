@@ -15,7 +15,7 @@
 Приоритеты: **P1** — брать в работу сейчас · **P2** — референс, когда дойдут руки ·
 **P3** — полка (знать, что есть).
 
-Полные описания всех 139 — в [STARS.md](./STARS.md). Разбор восьмёрки — в [STARS-REVIEW.md](./STARS-REVIEW.md).
+Полные описания всех 136 — в [STARS.md](./STARS.md). Разбор восьмёрки — в [STARS-REVIEW.md](./STARS-REVIEW.md).
 
 **Доска каталога:** [BOARD.md](./BOARD.md) — те же репозитории, но по стадиям.
 
@@ -91,6 +91,7 @@ CLI, браузер. Модели — любые, с ротацией и учё�
 | [`ComposioHQ/awesome-claude-skills`](https://github.com/ComposioHQ/awesome-claude-skills) | 80k | P3 | Каталог готовых скиллов: искать перед тем, как писать свой |
 | [`obsidianmd/obsidian-skills`](https://github.com/obsidianmd/obsidian-skills) | 54k | P3 | Как вендор описывает свои форматы для агента — образец скилла к собственному формату |
 | [`axiiom-ru/agents`](https://github.com/axiiom-ru/agents) | 7 | **P1** | Свой канон «владелец — координатор — агенты»: стерильное ядро + проектный оверлей `project.json`. Опора протокола для центра агентов |
+| [`cloudspannerecosystem/spannercg`](https://github.com/cloudspannerecosystem/spannercg) | 3.5k | P2 | Код-граф для coding-агентов (Spanner Graph от Google): как отдают агенту контекст большой кодовой базы |
 
 **Чего в звёздах нет, а для центра нужно:** брокер очередей с приоритетами, хранилище сессий
 агентов, слой секретов и политик. Это писать самому — донора нет.
@@ -184,16 +185,14 @@ Swift/SwiftUI/AppKit, без Electron. Ключевое — ощущение с�
 | Репозиторий | ★ | P | Что взять |
 |---|---|---|---|
 | [`koda-dernet/Side-Step`](https://github.com/koda-dernet/Side-Step) | 159 | P2 | Обучение/инференс ACE-Step 1.5: своя генерация музыки для `dajet` и `joer` |
+| [`OpenBMB/MiniCPM-o`](https://github.com/OpenBMB/MiniCPM-o) | 27k | P2 | On-device зрение/речь/действия в одной модели (преемник MiniCPM-V). Локальный «глаз и голос» приложения без облака |
+| [`Tongyi-MAI/Z-Image`](https://github.com/Tongyi-MAI/Z-Image) | 12k | P3 | Без описания, 12k звёзд, последний пуш февраль 2026 — разобрать или снять |
 | [`QwenLM/Qwen-Image`](https://github.com/QwenLM/Qwen-Image) | 8.4k | P3 | Картинки с сильным рендером текста: баннеры, обложки |
 | [`zai-org/GLM-Image`](https://github.com/zai-org/GLM-Image) | 1.1k | P3 | Авторегрессионная генерация изображений — архитектурно интересно |
 | [`XiaomiMiMo/MiMo-V2-Flash`](https://github.com/XiaomiMiMo/MiMo-V2-Flash) | 1.4k | P3 | Дешёвая reasoning-модель под агентные циклы |
 | [`Tencent-Hunyuan/Hy3`](https://github.com/Tencent-Hunyuan/Hy3) | 671 | P3 | Экономика инференса 295B MoE |
-| [`OpenBMB/MiniCPM-V`](https://github.com/OpenBMB/MiniCPM-V) | 27k | P2 | On-device зрение/речь: 35B-A3B MoE и 1B, 3 ГБ памяти на телефоне. Локальный «глаз» приложения без облака |
 | [`SliverFold/LLM-Manager`](https://github.com/SliverFold/LLM-Manager) | 19 | P2 | Веб-панель локального LLM-стека: vLLM / llama.cpp / Ollama / LM Studio, LiteLLM-шлюз, монитор VRAM. Linux + Windows — как референс архитектуры, не рабочее окружение на macOS |
 | [`net-merge/net-merge`](https://github.com/net-merge/net-merge) | 2.6k | P3 | Агрегация каналов (Wi-Fi + LTE). К трём задачам не относится — на полке |
-| [`BEPb/image_to_prompt`](https://github.com/BEPb/image_to_prompt) | 49 | P3 | Картинка → промпт (2023, учебный) |
-| [`BEPb/Image_Colorization`](https://github.com/BEPb/Image_Colorization) | 53 | P3 | Раскрашивание ч/б (2023, учебный) |
-| [`delbeke/vectorizer`](https://github.com/delbeke/vectorizer) | 4 | P3 | Растр → SVG, простой пример |
 | [`bestdeejay-design/raster-to-svg`](https://github.com/bestdeejay-design/raster-to-svg) | 1 | P3 | Свой PNG→SVG конвертер |
 | [`bestdeejay-design/imgforge`](https://github.com/bestdeejay-design/imgforge) | 1 | P3 | Обрезка/оптимизация картинок в браузере |
 | [`laravel/laravel`](https://github.com/laravel/laravel) | 85k | P2 | Заготовка под PHP-проекты (`basedata`, `lovii-tech`) |
@@ -236,8 +235,6 @@ Swift/SwiftUI/AppKit, без Electron. Ключевое — ощущение с�
 | Репозиторий | Почему |
 |---|---|
 | [`kriptong/litca-ru`](https://github.com/kriptong/litca-ru) | Нет описания, пусто, назначение неизвестно |
-| [`1Crazymoney/agency-agents`](https://github.com/1Crazymoney/agency-agents) | Копия `msitarzewski/agency-agents` |
-| [`1Crazymoney/mythos-agent`](https://github.com/1Crazymoney/mythos-agent) | 2 звезды, признаков жизни нет |
 
 ## E. Игры
 

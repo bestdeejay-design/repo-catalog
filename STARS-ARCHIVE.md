@@ -13,4 +13,10 @@
 
 Формат: дата снятия — репозиторий — звёзды на момент снятия — язык — описание автора.
 
-_Пока пусто: ни одна звезда ещё не снималась._
+## Снято 2026-12-24
+
+- [1Crazymoney/agency-agents](https://github.com/1Crazymoney/agency-agents) — ★2 · — · A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
+- [1Crazymoney/mythos-agent](https://github.com/1Crazymoney/mythos-agent) — ★2 · — · The AI security agent that guards your code.
+- [BEPb/Image_Colorization](https://github.com/BEPb/Image_Colorization) — ★53 · Python · без описания
+- [BEPb/image_to_prompt](https://github.com/BEPb/image_to_prompt) — ★49 · Python · без описания
+- [delbeke/vectorizer](https://github.com/delbeke/vectorizer) — ★4 · JavaScript · Convert bitmap to SVG vector image

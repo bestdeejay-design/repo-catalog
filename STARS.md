@@ -3,7 +3,7 @@
 Что это: каталог чужих репозиториев, которым я поставил ⭐, с описанием на русском —
 что это на самом деле, чем полезно и что из него можно забрать в свои проекты.
 
-- Всего в звёздах: **139** (сверено через `gh api user/starred`, 2026-12-21)
+- Всего в звёздах: **136** (сверено через `gh api user/starred`, 2026-12-24)
 - Свои репозитории здесь не дублируются полностью — только те, что я лайкнул (раздел «Свои»).
 - Каталог **моих** репозиториев — в [README.md](./README.md).
 - Обратная сторона — [RATING.md](./RATING.md): сколько ⭐ собрали мои репозитории (считает `stars_received.py`).
@@ -22,7 +22,7 @@
 
 ---
 
-## 1. Агенты и обвязка вокруг них (13)
+## 1. Агенты и обвязка вокруг них (14)
 
 | Репозиторий | ★ | Стек | Что это | Чем полезен |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@
 | [`jgouviergmail/LIA-Assistant`](https://github.com/jgouviergmail/LIA-Assistant) | 75 | Python | Мульти-агентный ассистент на LangGraph с Human-in-the-Loop | 🟡 Готовая схема «человек подтверждает шаг» в LangGraph-графе |
 | [`affaan-m/ECC`](https://github.com/affaan-m/ECC) | 310k | JS | Харнесс-оптимизация агентов: наборы навыков, «инстинктов», памяти, безопасности и research-first цикла для Claude Code, Codex, Opencode, Cursor | 🟡 Как поведение агента разложено на переносимые слои (навык / инстинкт / память / политика) — сверять со своим `AGENTS.md`, забирать структуру, не объём |
 | [`Graphify-Labs/graphify`](https://github.com/Graphify-Labs/graphify) | 153k | Python | Кодовая база вместе с доками, SQL-схемами, конфигами и PDF превращается в граф знаний: локальный детерминированный разбор AST (tree-sitter), у каждого ребра объяснение, векторного хранилища нет; оформлено как скилл `/graphify` для Claude Code, Cursor, Codex, Gemini CLI | 🟢 Под `knowledge-base` и `lovii-crm`: граф вместо «нарезки на чанки» — связи и происхождение каждого ребра видны, ответ можно проверить. Смотреть заодно, как скилл упаковал тяжёлый пайплайн |
+| [`cloudspannerecosystem/spannercg`](https://github.com/cloudspannerecosystem/spannercg) | 3.5k | TS | Spanner Code Graph: код-граф, который даёт coding-агентам контекст корпоративной кодовой базы | 🟡 Тот же класс задач, что у `graphify`, но от Google поверх Spanner Graph: как enterprise-контекст кодовой базы отдают агенту. Смотреть схему графа и способ подключения к агенту |
 
 ## 2. Промпты, скиллы, паттерны (15)
 
@@ -104,7 +105,7 @@
 
 | Репозиторий | ★ | Стек | Что это | Чем полезен |
 |---|---|---|---|---|
-| [`OpenBMB/MiniCPM-V`](https://github.com/OpenBMB/MiniCPM-V) | 27k | Python | On-device мультимодальная серия: MiniCPM-V 4.7 (35B-A3B MoE и 1B), MiniCPM-o 4.5 со зрением и речью | 🟡 Локальное зрение на своём железе: 3 ГБ памяти на телефоне, GGUF/llama.cpp-ветки. Кандидат в «AI внутри приложения» без облака |
+| [`OpenBMB/MiniCPM-o`](https://github.com/OpenBMB/MiniCPM-o) | 27k | Python | On-device мультимодальная серия MiniCPM-o: «видит, слышит и говорит» — зрение, речь и действия в одной модели (преемник MiniCPM-V) | 🟡 Локальное зрение и речь на своём железе, кандидат в «AI внутри приложения» без облака. Репозиторий переехал с `OpenBMB/MiniCPM-V` |
 | [`QwenLM/Qwen-Image`](https://github.com/QwenLM/Qwen-Image) | 8.4k | Python | Модель генерации изображений с сильным рендером текста | 🟡 Картинки с надписями — под баннеры/обложки |
 | [`zai-org/GLM-Image`](https://github.com/zai-org/GLM-Image) | 1.1k | Python | Авторегрессионная генерация изображений | ⚪ Альтернатива диффузии, интересна архитектурно |
 | [`XiaomiMiMo/MiMo-V2-Flash`](https://github.com/XiaomiMiMo/MiMo-V2-Flash) | 1.4k | — | Компактная reasoning/agent-модель | ⚪ Дешёвая модель под агентные циклы |
@@ -200,24 +201,20 @@
 | [`dajetbro/dajetbro`](https://github.com/dajetbro/dajetbro) | 1 | — | Профиль Dajet |
 
 Ещё одна своя звезда — `bestdeejay-design/alien-cosmic` (P1) — живёт только в [TASKS.md](./TASKS.md),
-трек E: это рабочая игра, а не карточка каталога. Поэтому 138 строк в каталоге + он = 139 звёзд.
+трек E: это рабочая игра, а не карточка каталога. Поэтому 135 строк в каталоге + он = 136 звёзд.
 
-## 11. На разбор / непонятное (3)
+## 11. На разбор / непонятное (2)
 
 | Репозиторий | ★ | Стек | Что это |
 |---|---|---|---|
 | [`kriptong/litca-ru`](https://github.com/kriptong/litca-ru) | 1 | — | Пустое описание, непонятное назначение — разобрать или снять звезду |
-| [`1Crazymoney/agency-agents`](https://github.com/1Crazymoney/agency-agents) | 2 | — | Копия `msitarzewski/agency-agents` — держать не нужно |
-| [`1Crazymoney/mythos-agent`](https://github.com/1Crazymoney/mythos-agent) | 2 | — | «AI security agent, который охраняет код» — проверить, живой ли |
+| [`Tongyi-MAI/Z-Image`](https://github.com/Tongyi-MAI/Z-Image) | 12k | Python | Без описания; 12k звёзд, последний пуш 09.02.2026 — разобрать, что это, или снять звезду |
 
 ## 12. Прочее (5)
 
 | Репозиторий | ★ | Стек | Что это |
 |---|---|---|---|
 | [`net-merge/net-merge`](https://github.com/net-merge/net-merge) | 2.6k | Go | Складывает несколько интернет-каналов в один: Wi-Fi + Ethernet + телефонный хотспот |
-| [`BEPb/image_to_prompt`](https://github.com/BEPb/image_to_prompt) | 49 | Python | Картинка → промпт (2023, учебный) |
-| [`BEPb/Image_Colorization`](https://github.com/BEPb/Image_Colorization) | 53 | Python | Раскрашивание ч/б изображений (2023, учебный) |
-| [`delbeke/vectorizer`](https://github.com/delbeke/vectorizer) | 4 | JS | Растр → SVG, простой пример |
 | [`Talilard1/KoLib`](https://github.com/Talilard1/KoLib) | 6 | Kotlin | Библиотека электронных книг и менеджер Kobo для Android: каталог книг и комиксов, отправка на ридер, чтение и правка; GPL-3.0, 12 языков, без аккаунта |
 
 ---
