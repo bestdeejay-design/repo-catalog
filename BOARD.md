@@ -1,6 +1,6 @@
 # Канбан каталога
 
-> Собрано автоматически: 2026-12-24 13:57. Руками не править — перезапишется.
+> Собрано автоматически: 2026-12-24 17:59. Руками не править — перезапишется.
 > Карточка = репозиторий. Колонка = стадия. Источник правды — `TASKS.md`
 > (приоритеты), `OPTIONS.md` (кандидаты), `STARS-ARCHIVE.md` (архив).
 
@@ -43,7 +43,7 @@
 | [`bestdeejay-design/alien-cosmic-dist`](https://github.com/bestdeejay-design/alien-cosmic-dist) | 1 | Игры | Приватный дом разработки: исходники, история, ресерчи, симы |
 
 
-## 📚 Референс (P2) — 57
+## 📚 Референс (P2) — 58
 
 | Репозиторий | ★ | Трек | Что взять |
 |---|---|---|---|
@@ -73,6 +73,7 @@
 | [`leepokai/Codync`](https://github.com/leepokai/Codync) | 901 | Центр агентов | Агенты как боты в мессенджере: Claude Code, Codex, Gemini CLI, Cursor и 40+ со своей подп… |
 | [`Graphify-Labs/graphify`](https://github.com/Graphify-Labs/graphify) | 153k | Центр агентов | Граф знаний по коду и докам, у каждого ребра объяснение — проверяемая память агента без в… |
 | [`affaan-m/ECC`](https://github.com/affaan-m/ECC) | 310k | Центр агентов | Слои поведения агента (навыки / инстинкты / память / политика) как переносимые артефакты |
+| [`cloudspannerecosystem/spannercg`](https://github.com/cloudspannerecosystem/spannercg) | 3.5k | Центр агентов | Код-граф для coding-агентов (Spanner Graph от Google): как отдают агенту контекст большой… |
 | [`gluonfield/enchanted`](https://github.com/gluonfield/enchanted) | 6k | macOS | Нативный клиент к локальным моделям: UI-референс для «AI внутри приложения» |
 | [`ddalcu/mlx-serve`](https://github.com/ddalcu/mlx-serve) | 2.3k | macOS | Готовый локальный сервер моделей на MLX: навести Claude Code/Codex на `localhost:11234`, … |
 | [`justinwetch/HIGAgentSkills`](https://github.com/justinwetch/HIGAgentSkills) | 731 | macOS | Приёмка интерфейсов по Apple HIG: 157 выжимок, цитата нормы перед выводом, enforce-режим … |
@@ -89,7 +90,7 @@
 | [`rucorp/accounts`](https://github.com/rucorp/accounts) | 1 | LOVII CRM | Карта аккаунтов, почт, SSH — операционная гигиена |
 | [`ModernRelay/omnigraph`](https://github.com/ModernRelay/omnigraph) | 1.7k | LOVII CRM | Ветка на агента + three-way merge + политика на каждую запись: подтверждение встроено в с… |
 | [`koda-dernet/Side-Step`](https://github.com/koda-dernet/Side-Step) | 159 | Прочее | Обучение/инференс ACE-Step 1.5: своя генерация музыки для `dajet` и `joer` |
-| [`OpenBMB/MiniCPM-V`](https://github.com/OpenBMB/MiniCPM-V) | 27k | Прочее | On-device зрение/речь: 35B-A3B MoE и 1B, 3 ГБ памяти на телефоне. Локальный «глаз» прилож… |
+| [`OpenBMB/MiniCPM-o`](https://github.com/OpenBMB/MiniCPM-o) | 27k | Прочее | On-device зрение/речь/действия в одной модели (преемник MiniCPM-V). Локальный «глаз и гол… |
 | [`SliverFold/LLM-Manager`](https://github.com/SliverFold/LLM-Manager) | 19 | Прочее | Веб-панель локального LLM-стека: vLLM / llama.cpp / Ollama / LM Studio, LiteLLM-шлюз, мон… |
 | [`laravel/laravel`](https://github.com/laravel/laravel) | 85k | Прочее | Заготовка под PHP-проекты (`basedata`, `lovii-tech`) |
 | [`hexgrad/kokoro`](https://github.com/hexgrad/kokoro) | 9.7k | Прочее | 82M TTS на CPU, веса Apache, `pip install` — самый дешёвый офлайн-голос в приложении |
@@ -106,7 +107,7 @@
 | [`OpenD2K/opend2k`](https://github.com/OpenD2K/opend2k) | 575 | Игры | Нативный ребилд Dune 2000 (C++, SDL3, не OpenRA): обратная разработка Westwood, кроссплат… |
 
 
-## 🗂 На полке (P3) — 51
+## 🗂 На полке (P3) — 49
 
 | Репозиторий | ★ | Трек | Что взять |
 |---|---|---|---|
@@ -126,14 +127,12 @@
 | [`pawelmalak/flame`](https://github.com/pawelmalak/flame) | 6.6k | LOVII CRM | Внутренний портал со ссылками на сервисы |
 | [`bestdeejay-design/lovii-demo`](https://github.com/bestdeejay-design/lovii-demo) | 3 | LOVII CRM | Демо для клиентов |
 | [`axiiom-ru/lovii`](https://github.com/axiiom-ru/lovii) | 1 | LOVII CRM | Документы для публикации |
+| [`Tongyi-MAI/Z-Image`](https://github.com/Tongyi-MAI/Z-Image) | 12k | Прочее | Без описания, 12k звёзд, последний пуш февраль 2026 — разобрать или снять |
 | [`QwenLM/Qwen-Image`](https://github.com/QwenLM/Qwen-Image) | 8.4k | Прочее | Картинки с сильным рендером текста: баннеры, обложки |
 | [`zai-org/GLM-Image`](https://github.com/zai-org/GLM-Image) | 1.1k | Прочее | Авторегрессионная генерация изображений — архитектурно интересно |
 | [`XiaomiMiMo/MiMo-V2-Flash`](https://github.com/XiaomiMiMo/MiMo-V2-Flash) | 1.4k | Прочее | Дешёвая reasoning-модель под агентные циклы |
 | [`Tencent-Hunyuan/Hy3`](https://github.com/Tencent-Hunyuan/Hy3) | 671 | Прочее | Экономика инференса 295B MoE |
 | [`net-merge/net-merge`](https://github.com/net-merge/net-merge) | 2.6k | Прочее | Агрегация каналов (Wi-Fi + LTE). К трём задачам не относится — на полке |
-| [`BEPb/image_to_prompt`](https://github.com/BEPb/image_to_prompt) | 49 | Прочее | Картинка → промпт (2023, учебный) |
-| [`BEPb/Image_Colorization`](https://github.com/BEPb/Image_Colorization) | 53 | Прочее | Раскрашивание ч/б (2023, учебный) |
-| [`delbeke/vectorizer`](https://github.com/delbeke/vectorizer) | 4 | Прочее | Растр → SVG, простой пример |
 | [`bestdeejay-design/raster-to-svg`](https://github.com/bestdeejay-design/raster-to-svg) | 1 | Прочее | Свой PNG→SVG конвертер |
 | [`bestdeejay-design/imgforge`](https://github.com/bestdeejay-design/imgforge) | 1 | Прочее | Обрезка/оптимизация картинок в браузере |
 | [`ashleve/lightning-hydra-template`](https://github.com/ashleve/lightning-hydra-template) | 5.4k | Прочее | Правильная структура ML-экспериментов, если понадобится обучение |
@@ -187,22 +186,26 @@
 | [`slidevjs/slidev`](https://github.com/slidevjs/slidev) | 49k | MIT | C3 |
 | [`simonw/llm`](https://github.com/simonw/llm) | 13k | Apache-2.0 | A2, A3 |
 
-## 🗑 Помечены на снятие — 3
+## 🗑 Помечены на снятие — 1
 
 Ещё в звёздах, но пользы не видно. Снять звезду — уйдут в архив, останутся в истории.
 
 | Репозиторий | ★ | Трек | Почему |
 |---|---|---|---|
 | [`kriptong/litca-ru`](https://github.com/kriptong/litca-ru) | — | — | Нет описания, пусто, назначение неизвестно |
-| [`1Crazymoney/agency-agents`](https://github.com/1Crazymoney/agency-agents) | — | — | Копия `msitarzewski/agency-agents` |
-| [`1Crazymoney/mythos-agent`](https://github.com/1Crazymoney/mythos-agent) | — | — | 2 звезды, признаков жизни нет |
 
-## 🗄 Архив: снятые звёзды — 0
+## 🗄 Архив: снятые звёзды — 5
 
 Остаются для истории. Возвращаются в каталог, если звезда поставлена снова.
 
-_пусто_
+| Репозиторий | было | Описание |
+|---|---|---|---|
+| [`1Crazymoney/agency-agents`](https://github.com/1Crazymoney/agency-agents) | — | — | ★2 · — · A complete AI agency at your fingertips - From frontend wizards to Reddit commun… |
+| [`1Crazymoney/mythos-agent`](https://github.com/1Crazymoney/mythos-agent) | — | — | ★2 · — · The AI security agent that guards your code. |
+| [`BEPb/Image_Colorization`](https://github.com/BEPb/Image_Colorization) | — | — | ★53 · Python · без описания |
+| [`BEPb/image_to_prompt`](https://github.com/BEPb/image_to_prompt) | — | — | ★49 · Python · без описания |
+| [`delbeke/vectorizer`](https://github.com/delbeke/vectorizer) | — | — | ★4 · JavaScript · Convert bitmap to SVG vector image |
 
 ---
 
-Всего в каталоге: **137** · кандидатов: **17** · в архиве: **0**
+Всего в каталоге: **136** · кандидатов: **17** · в архиве: **5**
