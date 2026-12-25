@@ -1,0 +1,924 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-25T13:20:16.422874+03:00",
+ "window": {
+  "start": "2026-12-24T00:00:00+03:00",
+  "end": "2026-12-25T00:00:00+03:00"
+ },
+ "coverage": {
+  "owners": [
+   "bestdeejay-design",
+   "lovii-tech",
+   "axiiom-ru",
+   "lovii-ru",
+   "rucorp"
+  ],
+  "repos_total": 169,
+  "repos_archived": 5,
+  "projects": 14,
+  "tasks_total": 348
+ },
+ "summary": {
+  "added": 4,
+  "done": 3,
+  "in_progress": 7,
+  "commits": 43,
+  "repos_active": 9,
+  "issues_new": 0,
+  "issues_closed": 0,
+  "pr_open": 17,
+  "pr_merged": 16,
+  "attention": 7
+ },
+ "boards": [
+  {
+   "owner": "bestdeejay-design",
+   "number": 1,
+   "title": "Fonotext — центр задач",
+   "url": "https://github.com/users/bestdeejay-design/projects/1",
+   "total": 144,
+   "todo": 42,
+   "unset": 0,
+   "wip": 1,
+   "done": 101,
+   "added": 4,
+   "closed": 3
+  },
+  {
+   "owner": "lovii-tech",
+   "number": 1,
+   "title": "LOVII Audit — Канбан",
+   "url": "https://github.com/orgs/lovii-tech/projects/1",
+   "total": 65,
+   "todo": 59,
+   "unset": 0,
+   "wip": 1,
+   "done": 5,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 3,
+   "title": "Alien Cosmic — задачи",
+   "url": "https://github.com/users/bestdeejay-design/projects/3",
+   "total": 27,
+   "todo": 17,
+   "unset": 5,
+   "wip": 5,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 4,
+   "title": "Dajet UI — единая нативная база (macOS 27)",
+   "url": "https://github.com/users/bestdeejay-design/projects/4",
+   "total": 26,
+   "todo": 24,
+   "unset": 0,
+   "wip": 0,
+   "done": 2,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 12,
+   "title": "BRIIX — доска координатора",
+   "url": "https://github.com/users/bestdeejay-design/projects/12",
+   "total": 22,
+   "todo": 16,
+   "unset": 0,
+   "wip": 0,
+   "done": 6,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 8,
+   "title": "APPS",
+   "url": "https://github.com/users/bestdeejay-design/projects/8",
+   "total": 16,
+   "todo": 16,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 10,
+   "title": "AI-платформа",
+   "url": "https://github.com/users/bestdeejay-design/projects/10",
+   "total": 15,
+   "todo": 15,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 11,
+   "title": "INFRA — журнал изменений",
+   "url": "https://github.com/users/bestdeejay-design/projects/11",
+   "total": 11,
+   "todo": 10,
+   "unset": 0,
+   "wip": 0,
+   "done": 1,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 13,
+   "title": "LOVII — доска координатора",
+   "url": "https://github.com/users/bestdeejay-design/projects/13",
+   "total": 11,
+   "todo": 3,
+   "unset": 0,
+   "wip": 0,
+   "done": 8,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 7,
+   "title": "tgbots Контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/7",
+   "total": 5,
+   "todo": 0,
+   "unset": 2,
+   "wip": 0,
+   "done": 3,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 9,
+   "title": "Прожарка — контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/9",
+   "total": 3,
+   "todo": 3,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 14,
+   "title": "Заявки",
+   "url": "https://github.com/users/bestdeejay-design/projects/14",
+   "total": 2,
+   "todo": 2,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 6,
+   "title": "Агенты — контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/6",
+   "total": 1,
+   "todo": 1,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 5,
+   "title": "Полигон воркфлоу",
+   "url": "https://github.com/users/bestdeejay-design/projects/5",
+   "total": 0,
+   "todo": 0,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  }
+ ],
+ "tasks": {
+  "added": [
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "docs(inventory): артефакты инвентаризации панели 2026-12-23",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/365",
+    "number": 365,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-23T22:24:42Z",
+    "item_updated": "2026-12-23T22:24:51Z",
+    "created_at": "2026-12-23T22:24:41Z",
+    "closed_at": "2026-12-23T22:24:48Z",
+    "merged_at": "2026-12-23T22:24:48Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "fix(fs#361): build_stand_artifact сохраняет exec-биты (copy2)",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/366",
+    "number": 366,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Todo",
+    "bucket": "todo",
+    "state": "OPEN",
+    "item_created": "2026-12-23T22:25:44Z",
+    "item_updated": "2026-12-23T22:25:45Z",
+    "created_at": "2026-12-23T22:25:43Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "docs(inventory): уровень 2 — минимум контента по разделам",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/367",
+    "number": 367,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-23T22:38:11Z",
+    "item_updated": "2026-12-23T22:38:18Z",
+    "created_at": "2026-12-23T22:38:09Z",
+    "closed_at": "2026-12-23T22:38:16Z",
+    "merged_at": "2026-12-23T22:38:16Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "feat(lite): панель лайт — дашборд, операторы, звонки с транскрипциями (без аналитики и чек-листов)",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/368",
+    "number": 368,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-24T09:20:46Z",
+    "item_updated": "2026-12-24T23:34:54Z",
+    "created_at": "2026-12-24T09:20:43Z",
+    "closed_at": "2026-12-24T23:34:53Z",
+    "merged_at": "2026-12-24T23:34:52Z"
+   }
+  ],
+  "done": [
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "Deploy wave 22-23.12: рефакторинг #328 + фиксы правды панели (fs#363, аудит 23.12)",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/364",
+    "number": 364,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-23T04:08:52Z",
+    "item_updated": "2026-12-23T22:24:44Z",
+    "created_at": "2026-12-23T04:08:50Z",
+    "closed_at": "2026-12-23T22:24:42Z",
+    "merged_at": "2026-12-23T22:24:42Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "docs(inventory): артефакты инвентаризации панели 2026-12-23",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/365",
+    "number": 365,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-23T22:24:42Z",
+    "item_updated": "2026-12-23T22:24:51Z",
+    "created_at": "2026-12-23T22:24:41Z",
+    "closed_at": "2026-12-23T22:24:48Z",
+    "merged_at": "2026-12-23T22:24:48Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "docs(inventory): уровень 2 — минимум контента по разделам",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/367",
+    "number": 367,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-23T22:38:11Z",
+    "item_updated": "2026-12-23T22:38:18Z",
+    "created_at": "2026-12-23T22:38:09Z",
+    "closed_at": "2026-12-23T22:38:16Z",
+    "merged_at": "2026-12-23T22:38:16Z"
+   }
+  ],
+  "wip": [
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + броня + добыча",
+    "url": "https://github.com/bestdeejay-design/ace/issues/14",
+    "number": 14,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-03T07:00:12Z",
+    "item_updated": "2026-11-09T23:30:30Z",
+    "created_at": "2026-10-30T06:59:07Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Гелиос В3 «Обрастание» принят, КЦ кхарида — новая база",
+    "url": "https://github.com/bestdeejay-design/ace/issues/12",
+    "number": 12,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-03T07:00:15Z",
+    "item_updated": "2026-11-09T23:30:31Z",
+    "created_at": "2026-10-29T18:36:20Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер тревоги, обрезка objective в хедере",
+    "url": "https://github.com/bestdeejay-design/ace/issues/29",
+    "number": 29,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-05T17:05:56Z",
+    "item_updated": "2026-11-09T23:30:39Z",
+    "created_at": "2026-11-05T17:05:40Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на стенде (прод — после приёмки)",
+    "url": "https://github.com/bestdeejay-design/ace/issues/52",
+    "number": 52,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-09T18:51:41Z",
+    "item_updated": "2026-11-09T23:30:53Z",
+    "created_at": "2026-11-09T18:51:38Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово владельца 10.11)",
+    "url": "https://github.com/bestdeejay-design/ace/issues/54",
+    "number": 54,
+    "repo": "bestdeejay-design/ace",
+    "status": "На проверке",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-10T11:26:28Z",
+    "item_updated": "2026-11-10T20:02:27Z",
+    "created_at": "2026-11-10T11:26:19Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "lovii-tech/1",
+    "project_title": "LOVII Audit — Канбан",
+    "project_url": "https://github.com/orgs/lovii-tech/projects/1",
+    "type": "Issue",
+    "title": "[Аудит] Полный аудит платформы 05.11 — код×4, сервер, стенды, интеграции, доки",
+    "url": "https://github.com/lovii-tech/lovii-core/issues/37",
+    "number": 37,
+    "repo": "lovii-tech/lovii-core",
+    "status": "In progress",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-12-03T17:27:57Z",
+    "item_updated": "2026-12-03T17:27:59Z",
+    "created_at": "2026-11-05T07:37:19Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "W4-5 + W4-6: панель проверок стенда и единые живые гейты (arena → refactor)",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/330",
+    "number": 330,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "In Progress",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-12-17T16:13:44Z",
+    "item_updated": "2026-12-17T16:19:22Z",
+    "created_at": "2026-12-17T16:13:42Z",
+    "closed_at": null,
+    "merged_at": null
+   }
+  ]
+ },
+ "repos_active": [
+  {
+   "name": "lovii-tech/lovii-app",
+   "commits": 13,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 3,
+   "pr_merged": 3,
+   "commit_list": [
+    {
+     "sha": "6e45f92",
+     "message": "Merge pull request #164 from lovii-tech/staging",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T14:21:53Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/6e45f92fd68df997b9a7d01ae6a9bb55277189d4",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "9c90df7",
+     "message": "Merge pull request #163 from lovii-tech/master",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T14:13:54Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/9c90df717d0bc510a69aaa8655ea685694d1c6bd",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "4098af4",
+     "message": "Merge work/msp-pill-always-2412 -> staging: пилюля «Весь мерчант» всегда на NULL-строках; тумблер вправо на широких",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T11:30:32Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/4098af4d45dc654b7b4b2630c37627e16a82c598",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "2f95d12",
+     "message": "MspProducts: пилюля «Весь мерчант» на каждой NULL-строке; тумблер «Наличие» прижат вправо на широких",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T11:30:29Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/2f95d12610c12b6b0ea8b41237cf82215abaa86a",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "8e99670",
+     "message": "MspProducts: глушить форвард-клик label→input во всех ветках capture",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T09:14:09Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/8e9967052dee106e58df221c1da34fdd0a4884db",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "80ed806",
+     "message": "MspProducts: актив сегмента сохраняется при открытой форме",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T08:55:08Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/80ed806bfd2433acf842a20a91376a2bb44e85b5",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "192e59c",
+     "message": "Merge work/msp-products-final-2412 -> staging: ревью экрана «Товары» МСП (24.12)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T08:48:33Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/192e59ce880f69248374b070dc936eda2eab27b0",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "5da841f",
+     "message": "MspProducts: остальные задачи ревью 24.12 (3.2, 3.5–3.11, 3.14)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T08:48:24Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/5da841f6b90682fb039fbf85ecd8ce6ae5e08b7c",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "3bdbe58",
+     "message": "MspProducts: приоритет владельца — канон сегмента, P0 «мёртвый экран», один вход, отступ 16px",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T08:48:17Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/3bdbe58ebdacebd3105736b6aefaa27ed0e80e48",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "4f2f726",
+     "message": "Merge remote-tracking branch 'origin/staging' into work/msp-products-visual-perf-2312",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T07:37:08Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/4f2f7268b19ebe7604247b60f9b827b0a7f3adb1",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "1118461",
+     "message": "fix(msp): #103 подкатегории (кабинет, прототип subcategories-2312 дословно) + P1 nowrap сегментов. Панель категорий — аккордеон глубиной 2: шеврон только у разделов с детьми (children из ядра 13fcaf38), «На витрине» — только на строке раздела, счётчик раздела — вся ветка; раскрытый раздел — подкатегории с отступом 16px/точкой/счётчиком + пунктирная «+ Подкатегория»; форма подкатегории — read-only пилюля «Раздел: <имя>» + поле + «Создать» (POST parent_id); «Новая категория» → «Новый раздел» (+«Создать раздел», aria «Название нового раздела»); шторка «Отменить без сохранения?» («Не сохранять»/«Остаться») при закрытии грязной формы (уход из «Категории», тогл). Пикер товара: чипы разделов и подкатегорий («Раздел · имя»), выбор подкатегории = фактическая category_id. P1: AppSegmentControl — white-space: nowrap лейблам (max-stroke не действовал: текст — текстовый узел). Тесты: аккордеон/создание подкатегории с parent_id/422-ошибка/чипы пикера/тогл (193).",
+     "author": "bestdeejay-design",
+     "date": "2026-12-23T21:13:00Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/111846199ceb5ec44e6cc46f4c2e06b00392db60",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "3e440ef",
+     "message": "Merge commit 'd62f624' into work/msp-products-visual-perf-2312",
+     "author": "bestdeejay-design",
+     "date": "2026-12-23T21:13:00Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/3e440ef0017c84fc3426ade497c3f6955081c744",
+     "repo": "lovii-tech/lovii-app"
+    },
+    {
+     "sha": "f9045b5",
+     "message": "fix(msp): #103 табы «+ Товар / + Категория» — общий AppSegmentControl вместо легаси role-tabs (слово владельца 23.12, эталон выбора = существующий общий компонент). Тон accent: выбор = tiffany — мост --lv-accent-* → --role-accent-* в role-accent-vars (кабинет, не бренд-розовый клиента). Тогл-снятие по правкам владельца к прототипу: клик по активному сегменту снимает выбор (click-capture + preventDefault, радио синхронизирован), закрытие формы/панели; подсветка выбранного: accent-soft + inset 1.5px роли + shadow-float + вес 700 (контраст пары light 5.18 / dark 6.5 ≥ AA). Переключение режимов форму не уничтожает: уход в «Категорию» прячет форму, возврат возвращает; панель категорий видна по режиму, showForm товара не трогается. Тесты: тогл в обе стороны, сохранение формы при переключении, DOM-ассерты по radiogroup/радио. Прочие экраны кабинета не тронуты (их перевод — отдельная волна).",
+     "author": "bestdeejay-design",
+     "date": "2026-12-23T20:25:02Z",
+     "url": "https://github.com/lovii-tech/lovii-app/commit/f9045b5f7dfd29e8bb51a1a92eaeda557d42f065",
+     "repo": "lovii-tech/lovii-app"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/agent-hub",
+   "commits": 7,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "8e92e21",
+     "message": "chore(board): обновление 2026-12-25T08:19Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-25T08:19:39Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/8e92e21bc7ac40b5c1a14c58f76415a958f69903",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "799c6d4",
+     "message": "chore(board): обновление 2026-12-25T01:56Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-25T01:56:31Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/799c6d4ba4a13752caf762ee0f5978ba8e07d624",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "4944636",
+     "message": "chore(board): обновление 2026-12-24T21:41Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-24T21:41:50Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/494463674fd4527aa0f5e755dfc9aa4a203c9d13",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "a8975c1",
+     "message": "chore(board): обновление 2026-12-24T16:52Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-24T16:52:58Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/a8975c1dbe960f21d58d8ecb052c2bf351b00679",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "883a391",
+     "message": "chore(board): обновление 2026-12-24T09:32Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-24T09:32:17Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/883a3911f3dced51df721ea6411d43d2dce30eea",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "b2cb41e",
+     "message": "chore(board): обновление 2026-12-24T02:48Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-24T02:48:15Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/b2cb41e142c5f3867495732994e3a0b7e0ece44e",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "619ffd6",
+     "message": "chore(board): обновление 2026-12-23T22:18Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-23T22:18:42Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/619ffd68aa0c23836e0b7cb2c398b5383ba19231",
+     "repo": "bestdeejay-design/agent-hub"
+    }
+   ]
+  },
+  {
+   "name": "lovii-tech/lovii-core",
+   "commits": 6,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 3,
+   "pr_merged": 3,
+   "commit_list": [
+    {
+     "sha": "ec88d53",
+     "message": "Merge pull request #138 from lovii-tech/staging",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T14:52:07Z",
+     "url": "https://github.com/lovii-tech/lovii-core/commit/ec88d5320d84a93b756726e943b5cba16b3a7c21",
+     "repo": "lovii-tech/lovii-core"
+    },
+    {
+     "sha": "56f3f14",
+     "message": "Merge pull request #137 from lovii-tech/master",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T14:13:54Z",
+     "url": "https://github.com/lovii-tech/lovii-core/commit/56f3f1402a30a543b3e47587fbe210d13b10d3be",
+     "repo": "lovii-tech/lovii-core"
+    },
+    {
+     "sha": "adbd137",
+     "message": "Merge: P1 счётчики категорий в срезе точки -> staging",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T10:48:14Z",
+     "url": "https://github.com/lovii-tech/lovii-core/commit/adbd137f764cbfd1c592a834e8f1cde5c888e81d",
+     "repo": "lovii-tech/lovii-core"
+    },
+    {
+     "sha": "6fd804d",
+     "message": "fix(msp): offers_count категорий — в срезе точки (branch OR NULL), P1 24.12",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T10:48:11Z",
+     "url": "https://github.com/lovii-tech/lovii-core/commit/6fd804d7892057835e1df3a2950f9c3fdafa3b7a",
+     "repo": "lovii-tech/lovii-core"
+    },
+    {
+     "sha": "ab670a0",
+     "message": "Merge work/msp-products-branch-slice-2412 -> staging: P1 срез товаров точки (branch OR NULL)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T10:32:26Z",
+     "url": "https://github.com/lovii-tech/lovii-core/commit/ab670a0664e71323146afe30faf1fbf5ccfe8dce",
+     "repo": "lovii-tech/lovii-core"
+    },
+    {
+     "sha": "f74ea5b",
+     "message": "fix(msp): срез товаров точки = branch_id точки OR NULL (P1 24.12)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T10:32:18Z",
+     "url": "https://github.com/lovii-tech/lovii-core/commit/f74ea5b17cc236da498a077cdf1c29279c635620",
+     "repo": "lovii-tech/lovii-core"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/fonotext-server",
+   "commits": 5,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 4,
+   "pr_merged": 3,
+   "commit_list": [
+    {
+     "sha": "5e10a4a",
+     "message": "docs(lite): бриф развёртывания панели лайт на стенд для локального агента (#371)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-25T10:15:17Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/5e10a4ad083335f60c2a9b65999c173062904fd2",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "64d18ca",
+     "message": "feat(lite): панель лайт + фикс красного CI (#368)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T23:34:52Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/64d18cac75d718ad90c01616d1f92a5db0e26140",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "9382282",
+     "message": "docs(inventory): уровень 2 — строго необходимый минимум контента по разделам (#367)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-23T22:38:15Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/93822824efff61715069286bb4003d95f8cdcf36",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "025abf7",
+     "message": "docs(inventory): артефакты инвентаризации панели 2026-12-23 (#365)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-23T22:24:47Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/025abf7ab90895df187507e8a6426f2bac7ff8b6",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "f097aba",
+     "message": "Merge pull request #364 from bestdeejay-design/main-deploy-20261223",
+     "author": "bestdeejay-design",
+     "date": "2026-12-23T22:24:41Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/f097abac38f679f182861c2bd5678af6dd5d8fe6",
+     "repo": "bestdeejay-design/fonotext-server"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/repo-catalog",
+   "commits": 4,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "4deb08d",
+     "message": "chore(board): пересборка 2026-12-24T17:59Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-24T17:59:09Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/4deb08d8f620e5f6079824206d589da220f095df",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "6b0341c",
+     "message": "stars: сняты 5 мёртвых звёзд по решению владельца; +3 новых (spannercg, MiniCPM-o rename, Z-Image)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T17:58:55Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/6b0341c7d8b1135910711248d7b28f0ea01ebb18",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "fc80f38",
+     "message": "chore(board): пересборка 2026-12-24T13:57Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-24T13:57:47Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/fc80f386800884e9976a0c9a0b5177029241d444",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "64eaa4d",
+     "message": "reports: 2026-12-23 (Actions)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T10:11:23Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/64eaa4d74f8b8f1d0ed477f290d6ac5121fb42f2",
+     "repo": "bestdeejay-design/repo-catalog"
+    }
+   ]
+  },
+  {
+   "name": "lovii-tech/lovii-b2b",
+   "commits": 3,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "77526ab",
+     "message": "Merge pull request #47 from lovii-tech/staging",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T22:40:06Z",
+     "url": "https://github.com/lovii-tech/lovii-b2b/commit/77526ab5520f90857eb3fc6c3702ab337d13f257",
+     "repo": "lovii-tech/lovii-b2b"
+    },
+    {
+     "sha": "31fb9b7",
+     "message": "Merge pull request #46 from lovii-tech/fix/rector-disable-parallel-stable-ci",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T22:19:37Z",
+     "url": "https://github.com/lovii-tech/lovii-b2b/commit/31fb9b75d46b9b4106e1d764198e322918e609ce",
+     "repo": "lovii-tech/lovii-b2b"
+    },
+    {
+     "sha": "c3f6954",
+     "message": "fix(ci): disable rector parallel workers to avoid non-deterministic crashes",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T22:13:53Z",
+     "url": "https://github.com/lovii-tech/lovii-b2b/commit/c3f69542f5a58efe98e5e835964a0b5b6cd82a3f",
+     "repo": "lovii-tech/lovii-b2b"
+    }
+   ]
+  },
+  {
+   "name": "lovii-tech/lovii-admin",
+   "commits": 2,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 3,
+   "pr_merged": 3,
+   "commit_list": [
+    {
+     "sha": "9a3a0dd",
+     "message": "Merge pull request #30 from lovii-tech/staging",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T14:37:50Z",
+     "url": "https://github.com/lovii-tech/lovii-admin/commit/9a3a0dd4cfda4edb15fce0a9526e235341b7b8f6",
+     "repo": "lovii-tech/lovii-admin"
+    },
+    {
+     "sha": "5770252",
+     "message": "Merge pull request #29 from lovii-tech/master",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T14:13:54Z",
+     "url": "https://github.com/lovii-tech/lovii-admin/commit/5770252549a0d6b682c8131be360bfc32a6cd2ae",
+     "repo": "lovii-tech/lovii-admin"
+    }
+   ]
+  },
+  {
+   "name": "lovii-tech/lovii-cabinets",
+   "commits": 2,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 3,
+   "pr_merged": 3,
+   "commit_list": [
+    {
+     "sha": "f140ed0",
+     "message": "Merge pull request #24 from lovii-tech/staging",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T14:22:26Z",
+     "url": "https://github.com/lovii-tech/lovii-cabinets/commit/f140ed05957c3d01618dcefa692f297e115f616a",
+     "repo": "lovii-tech/lovii-cabinets"
+    },
+    {
+     "sha": "d115acd",
+     "message": "Merge pull request #23 from lovii-tech/master",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T14:13:54Z",
+     "url": "https://github.com/lovii-tech/lovii-cabinets/commit/d115acdc357aedabd7b2ef1209157c47d6a93451",
+     "repo": "lovii-tech/lovii-cabinets"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/infra",
+   "commits": 1,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 1,
+   "pr_merged": 1,
+   "commit_list": [
+    {
+     "sha": "69ee5d6",
+     "message": "docs: ACCESS/стенды — канон 24.12 (creds, дом проекта, проверенные доступы) (#139)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-24T17:19:49Z",
+     "url": "https://github.com/bestdeejay-design/infra/commit/69ee5d641f7d92b5f230ad87a87ff171ef30dcce",
+     "repo": "bestdeejay-design/infra"
+    }
+   ]
+  }
+ ],
+ "issues_outside_boards": [],
+ "attention": [
+  "**Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + бро…** — в работе, но без движения 45 дн. (Alien Cosmic — задачи, [#14](https://github.com/bestdeejay-design/ace/issues/14))",
+  "**Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Ге…** — в работе, но без движения 45 дн. (Alien Cosmic — задачи, [#12](https://github.com/bestdeejay-design/ace/issues/12))",
+  "**UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер трев…** — в работе, но без движения 45 дн. (Alien Cosmic — задачи, [#29](https://github.com/bestdeejay-design/ace/issues/29))",
+  "**Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на с…** — в работе, но без движения 45 дн. (Alien Cosmic — задачи, [#52](https://github.com/bestdeejay-design/ace/issues/52))",
+  "**PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово …** — в работе, но без движения 44 дн. (Alien Cosmic — задачи, [#54](https://github.com/bestdeejay-design/ace/issues/54))",
+  "**[Аудит] Полный аудит платформы 05.11 — код×4, сервер, стенды, интегра…** — в работе, но без движения 21 дн. (LOVII Audit — Канбан, [#37](https://github.com/lovii-tech/lovii-core/issues/37))",
+  "**Полигон воркфлоу** — доска пуста (`bestdeejay-design/5`)"
+ ],
+ "local_debt": null
+}
