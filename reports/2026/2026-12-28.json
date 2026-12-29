@@ -1,0 +1,1086 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-29T13:48:11.995870+03:00",
+ "window": {
+  "start": "2026-12-28T00:00:00+03:00",
+  "end": "2026-12-29T00:00:00+03:00"
+ },
+ "coverage": {
+  "owners": [
+   "bestdeejay-design",
+   "lovii-tech",
+   "axiiom-ru",
+   "lovii-ru",
+   "rucorp"
+  ],
+  "repos_total": 169,
+  "repos_archived": 5,
+  "projects": 14,
+  "tasks_total": 420
+ },
+ "summary": {
+  "added": 8,
+  "done": 7,
+  "in_progress": 6,
+  "commits": 48,
+  "repos_active": 9,
+  "issues_new": 0,
+  "issues_closed": 0,
+  "pr_open": 13,
+  "pr_merged": 10,
+  "attention": 7
+ },
+ "boards": [
+  {
+   "owner": "bestdeejay-design",
+   "number": 1,
+   "title": "Fonotext — центр задач",
+   "url": "https://github.com/users/bestdeejay-design/projects/1",
+   "total": 216,
+   "todo": 52,
+   "unset": 0,
+   "wip": 0,
+   "done": 164,
+   "added": 8,
+   "closed": 7
+  },
+  {
+   "owner": "lovii-tech",
+   "number": 1,
+   "title": "LOVII Audit — Канбан",
+   "url": "https://github.com/orgs/lovii-tech/projects/1",
+   "total": 65,
+   "todo": 59,
+   "unset": 0,
+   "wip": 1,
+   "done": 5,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 3,
+   "title": "Alien Cosmic — задачи",
+   "url": "https://github.com/users/bestdeejay-design/projects/3",
+   "total": 27,
+   "todo": 17,
+   "unset": 5,
+   "wip": 5,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 4,
+   "title": "Dajet UI — единая нативная база (macOS 27)",
+   "url": "https://github.com/users/bestdeejay-design/projects/4",
+   "total": 26,
+   "todo": 24,
+   "unset": 0,
+   "wip": 0,
+   "done": 2,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 12,
+   "title": "BRIIX — доска координатора",
+   "url": "https://github.com/users/bestdeejay-design/projects/12",
+   "total": 22,
+   "todo": 16,
+   "unset": 0,
+   "wip": 0,
+   "done": 6,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 8,
+   "title": "APPS",
+   "url": "https://github.com/users/bestdeejay-design/projects/8",
+   "total": 16,
+   "todo": 16,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 10,
+   "title": "AI-платформа",
+   "url": "https://github.com/users/bestdeejay-design/projects/10",
+   "total": 15,
+   "todo": 15,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 11,
+   "title": "INFRA — журнал изменений",
+   "url": "https://github.com/users/bestdeejay-design/projects/11",
+   "total": 11,
+   "todo": 10,
+   "unset": 0,
+   "wip": 0,
+   "done": 1,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 13,
+   "title": "LOVII — доска координатора",
+   "url": "https://github.com/users/bestdeejay-design/projects/13",
+   "total": 11,
+   "todo": 3,
+   "unset": 0,
+   "wip": 0,
+   "done": 8,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 7,
+   "title": "tgbots Контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/7",
+   "total": 5,
+   "todo": 0,
+   "unset": 2,
+   "wip": 0,
+   "done": 3,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 9,
+   "title": "Прожарка — контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/9",
+   "total": 3,
+   "todo": 3,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 14,
+   "title": "Заявки",
+   "url": "https://github.com/users/bestdeejay-design/projects/14",
+   "total": 2,
+   "todo": 2,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 6,
+   "title": "Агенты — контроль",
+   "url": "https://github.com/users/bestdeejay-design/projects/6",
+   "total": 1,
+   "todo": 1,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  },
+  {
+   "owner": "bestdeejay-design",
+   "number": 5,
+   "title": "Полигон воркфлоу",
+   "url": "https://github.com/users/bestdeejay-design/projects/5",
+   "total": 0,
+   "todo": 0,
+   "unset": 0,
+   "wip": 0,
+   "done": 0,
+   "added": 0,
+   "closed": 0
+  }
+ ],
+ "tasks": {
+  "added": [
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "fix(admission): tolerate unreadable hash/dedup index (инцидент 28.12)",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/427",
+    "number": 427,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T08:39:03Z",
+    "item_updated": "2026-12-28T08:48:03Z",
+    "created_at": "2026-12-28T08:39:02Z",
+    "closed_at": "2026-12-28T08:48:00Z",
+    "merged_at": "2026-12-28T08:48:00Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "lite-canon: каноничная БД лайта + бекап/ротация + restore",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/428",
+    "number": 428,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Todo",
+    "bucket": "todo",
+    "state": "OPEN",
+    "item_created": "2026-12-28T09:09:49Z",
+    "item_updated": "2026-12-28T09:09:50Z",
+    "created_at": "2026-12-28T09:09:48Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "feat(panel): витрина «Каталог базы» /dashboard/catalog",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/429",
+    "number": 429,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T09:10:20Z",
+    "item_updated": "2026-12-28T09:37:20Z",
+    "created_at": "2026-12-28T09:10:19Z",
+    "closed_at": "2026-12-28T09:37:18Z",
+    "merged_at": "2026-12-28T09:37:18Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "fix(registry_stats): root для flat-развёртки стенда",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/430",
+    "number": 430,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T09:51:49Z",
+    "item_updated": "2026-12-28T10:01:17Z",
+    "created_at": "2026-12-28T09:51:48Z",
+    "closed_at": "2026-12-28T10:01:14Z",
+    "merged_at": "2026-12-28T10:01:14Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "revert(panel): убрать витрину «Каталог» из основной панели (решение владельца 28.12)",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/431",
+    "number": 431,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T12:16:26Z",
+    "item_updated": "2026-12-28T12:25:05Z",
+    "created_at": "2026-12-28T12:16:16Z",
+    "closed_at": "2026-12-28T12:25:03Z",
+    "merged_at": "2026-12-28T12:25:03Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "feat(lite): блок «Каталог базы» на дашборде лайта /lite",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/432",
+    "number": 432,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T12:43:24Z",
+    "item_updated": "2026-12-28T12:52:12Z",
+    "created_at": "2026-12-28T12:43:23Z",
+    "closed_at": "2026-12-28T12:52:09Z",
+    "merged_at": "2026-12-28T12:52:09Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "fix(lite): CSS блока «Каталог базы» — имена классов как в прототипе",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/433",
+    "number": 433,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T20:00:52Z",
+    "item_updated": "2026-12-28T20:09:41Z",
+    "created_at": "2026-12-28T20:00:51Z",
+    "closed_at": "2026-12-28T20:09:38Z",
+    "merged_at": "2026-12-28T20:09:38Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "style(lite): типографика блока «Каталог базы» по прототипу",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/434",
+    "number": 434,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T20:26:23Z",
+    "item_updated": "2026-12-28T20:35:24Z",
+    "created_at": "2026-12-28T20:26:21Z",
+    "closed_at": "2026-12-28T20:35:21Z",
+    "merged_at": "2026-12-28T20:35:21Z"
+   }
+  ],
+  "done": [
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "fix(admission): tolerate unreadable hash/dedup index (инцидент 28.12)",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/427",
+    "number": 427,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T08:39:03Z",
+    "item_updated": "2026-12-28T08:48:03Z",
+    "created_at": "2026-12-28T08:39:02Z",
+    "closed_at": "2026-12-28T08:48:00Z",
+    "merged_at": "2026-12-28T08:48:00Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "feat(panel): витрина «Каталог базы» /dashboard/catalog",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/429",
+    "number": 429,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T09:10:20Z",
+    "item_updated": "2026-12-28T09:37:20Z",
+    "created_at": "2026-12-28T09:10:19Z",
+    "closed_at": "2026-12-28T09:37:18Z",
+    "merged_at": "2026-12-28T09:37:18Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "fix(registry_stats): root для flat-развёртки стенда",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/430",
+    "number": 430,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T09:51:49Z",
+    "item_updated": "2026-12-28T10:01:17Z",
+    "created_at": "2026-12-28T09:51:48Z",
+    "closed_at": "2026-12-28T10:01:14Z",
+    "merged_at": "2026-12-28T10:01:14Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "revert(panel): убрать витрину «Каталог» из основной панели (решение владельца 28.12)",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/431",
+    "number": 431,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T12:16:26Z",
+    "item_updated": "2026-12-28T12:25:05Z",
+    "created_at": "2026-12-28T12:16:16Z",
+    "closed_at": "2026-12-28T12:25:03Z",
+    "merged_at": "2026-12-28T12:25:03Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "feat(lite): блок «Каталог базы» на дашборде лайта /lite",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/432",
+    "number": 432,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T12:43:24Z",
+    "item_updated": "2026-12-28T12:52:12Z",
+    "created_at": "2026-12-28T12:43:23Z",
+    "closed_at": "2026-12-28T12:52:09Z",
+    "merged_at": "2026-12-28T12:52:09Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "fix(lite): CSS блока «Каталог базы» — имена классов как в прототипе",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/433",
+    "number": 433,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T20:00:52Z",
+    "item_updated": "2026-12-28T20:09:41Z",
+    "created_at": "2026-12-28T20:00:51Z",
+    "closed_at": "2026-12-28T20:09:38Z",
+    "merged_at": "2026-12-28T20:09:38Z"
+   },
+   {
+    "project": "bestdeejay-design/1",
+    "project_title": "Fonotext — центр задач",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/1",
+    "type": "PullRequest",
+    "title": "style(lite): типографика блока «Каталог базы» по прототипу",
+    "url": "https://github.com/bestdeejay-design/fonotext-server/pull/434",
+    "number": 434,
+    "repo": "bestdeejay-design/fonotext-server",
+    "status": "Done",
+    "bucket": "done",
+    "state": "MERGED",
+    "item_created": "2026-12-28T20:26:23Z",
+    "item_updated": "2026-12-28T20:35:24Z",
+    "created_at": "2026-12-28T20:26:21Z",
+    "closed_at": "2026-12-28T20:35:21Z",
+    "merged_at": "2026-12-28T20:35:21Z"
+   }
+  ],
+  "wip": [
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + броня + добыча",
+    "url": "https://github.com/bestdeejay-design/ace/issues/14",
+    "number": 14,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-03T07:00:12Z",
+    "item_updated": "2026-11-09T23:30:30Z",
+    "created_at": "2026-10-30T06:59:07Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Гелиос В3 «Обрастание» принят, КЦ кхарида — новая база",
+    "url": "https://github.com/bestdeejay-design/ace/issues/12",
+    "number": 12,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-03T07:00:15Z",
+    "item_updated": "2026-11-09T23:30:31Z",
+    "created_at": "2026-10-29T18:36:20Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер тревоги, обрезка objective в хедере",
+    "url": "https://github.com/bestdeejay-design/ace/issues/29",
+    "number": 29,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-05T17:05:56Z",
+    "item_updated": "2026-11-09T23:30:39Z",
+    "created_at": "2026-11-05T17:05:40Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на стенде (прод — после приёмки)",
+    "url": "https://github.com/bestdeejay-design/ace/issues/52",
+    "number": 52,
+    "repo": "bestdeejay-design/ace",
+    "status": "В работе",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-09T18:51:41Z",
+    "item_updated": "2026-11-09T23:30:53Z",
+    "created_at": "2026-11-09T18:51:38Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "bestdeejay-design/3",
+    "project_title": "Alien Cosmic — задачи",
+    "project_url": "https://github.com/users/bestdeejay-design/projects/3",
+    "type": "Issue",
+    "title": "PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово владельца 10.11)",
+    "url": "https://github.com/bestdeejay-design/ace/issues/54",
+    "number": 54,
+    "repo": "bestdeejay-design/ace",
+    "status": "На проверке",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-11-10T11:26:28Z",
+    "item_updated": "2026-11-10T20:02:27Z",
+    "created_at": "2026-11-10T11:26:19Z",
+    "closed_at": null,
+    "merged_at": null
+   },
+   {
+    "project": "lovii-tech/1",
+    "project_title": "LOVII Audit — Канбан",
+    "project_url": "https://github.com/orgs/lovii-tech/projects/1",
+    "type": "Issue",
+    "title": "[Аудит] Полный аудит платформы 05.11 — код×4, сервер, стенды, интеграции, доки",
+    "url": "https://github.com/lovii-tech/lovii-core/issues/37",
+    "number": 37,
+    "repo": "lovii-tech/lovii-core",
+    "status": "In progress",
+    "bucket": "wip",
+    "state": "OPEN",
+    "item_created": "2026-12-03T17:27:57Z",
+    "item_updated": "2026-12-03T17:27:59Z",
+    "created_at": "2026-11-05T07:37:19Z",
+    "closed_at": null,
+    "merged_at": null
+   }
+  ]
+ },
+ "repos_active": [
+  {
+   "name": "bestdeejay-design/fonotext-server",
+   "commits": 27,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 8,
+   "pr_merged": 7,
+   "commit_list": [
+    {
+     "sha": "969756e",
+     "message": "Merge pull request #442 from bestdeejay-design/feat/lite-catalog-densiti",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T06:27:40Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/969756ead0621eaacf03d944dc2e0624c12c645d",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "741a490",
+     "message": "style(lite): дельта прототипа — график 150px, карточки drill без подписей/прочерков с barbg прижатой (dcard flex), ужик 01/02 (паддинг 10/14/8, кольцо 100%/170, строки 5px, base-grid 14/6, kpis 8/gap5), c5/c7 из 12, адаптив 980/640",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T06:18:33Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/741a49086acf33f6dd4750babc8099daf7824cef",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "1bfdc12",
+     "message": "Merge pull request #441 from bestdeejay-design/feat/lite-catalog-densiti",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T05:33:05Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/1bfdc12d20aed60de0b46e041f63461ce86a31b6",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "fc757ee",
+     "message": "artifacts(#436): скриншот и HTML «после» уплотнения виджетов 01/02",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T05:32:23Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/fc757ee2cd2d38f402a04084b539f277f99e56a5",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "29f7934",
+     "message": "Merge pull request #440 from bestdeejay-design/feat/lite-catalog-densiti",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T04:40:06Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/29f7934561e1f2c5bfe55408dbb2148dbad83333",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "bf5bb37",
+     "message": "style(lite): виджеты 01/02 компактнее по владельцу (воздух −15–20%: паддинги 20→14/16, строки 14→8, кольцо 132→108, герой 44→30, KPI 20→17, полосы 16→12)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T04:30:56Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/bf5bb3707255eb7dc3956030afb321ac0f495146",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "96023ef",
+     "message": "Merge pull request #439 from bestdeejay-design/feat/lite-catalog-densiti",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T01:28:05Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/96023efcad9933c3cd75b750f1ea621a84179217",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "abd7a3c",
+     "message": "artifacts(#436): скриншоты приёмки блока «Каталог базы» на проде + md5 сверка HTML",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T01:26:47Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/abd7a3c2830492158e97fa70be8031ee3d2a021f",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "e2efeb6",
+     "message": "Merge pull request #438 from bestdeejay-design/feat/lite-catalog-densiti",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T00:26:18Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/e2efeb66c5bbf2cfe0d4e664c3d5ced5b5b0be7d",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "e16f7be",
+     "message": "fix(lite): кольцо 01 — округление как в прототипе (канон 17,7%); floor только в конверсии 02",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T00:17:19Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/e16f7be6c48c3b427f533b9829f7c8867db2f336",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "e78dd0f",
+     "message": "Merge pull request #437 from bestdeejay-design/feat/lite-catalog-densiti",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T00:05:46Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/e78dd0f71b39105f2f04087fa79411f211a288d4",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "029374d",
+     "message": "feat(lite): блок «Каталог базы» по прототипу вариант-3-денсити (issue #436)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-29T00:05:22Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/029374dc9600044dd0402861f2723c0ad1299190",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "b6e177a",
+     "message": "Merge pull request #434 from bestdeejay-design/fix/lite-catalog-typography",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T20:35:20Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/b6e177ab7e0ad5ef3a8f8f10d3a3ff5473aa1ce1",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "b4e0709",
+     "message": "style(lite): типографика блока «Каталог базы» по прототипу",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T20:26:12Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/b4e0709b389f92c38998344f18fe251d057b7f14",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "c2f5abd",
+     "message": "Merge pull request #433 from bestdeejay-design/fix/lite-catalog-css",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T20:09:37Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/c2f5abd8a24197e30f6a787a22ebc8f16d3c89e9",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "aff475a",
+     "message": "fix(lite): CSS блока «Каталог базы» — имена классов как в прототипе (ring/frow/bento/dcard)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T20:00:40Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/aff475a0677dbd81acb9bb6672ac07ebe9c12933",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "78c8eb1",
+     "message": "Merge pull request #432 from bestdeejay-design/feat/lite-catalog-block",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T12:52:09Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/78c8eb19a735ef769ad1b8d7bb22275ec59e532f",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "024d2be",
+     "message": "feat(lite): блок «Каталог базы» на дашборде лайта (решение владельца 28.12)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T12:43:19Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/024d2bea9a969f81a5e1dba55806f07d0e309aac",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "23cca3f",
+     "message": "Merge pull request #431 from bestdeejay-design/revert/dashboard-catalog",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T12:25:03Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/23cca3fe2cd344649f0895795f5861ace1827bc0",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "7069263",
+     "message": "revert(panel): убрать витрину «Каталог» из основной панели (решение владельца 28.12)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T12:15:46Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/70692639866b6ccb4b542332ac7c0a068302d8bf",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "2794e64",
+     "message": "Merge pull request #430 from bestdeejay-design/feat/dashboard-catalog",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T10:01:14Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/2794e641c542182b91394239744ac8067096a729",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "50ceab8",
+     "message": "fix(registry_stats): root для flat-развёртки стенда — store/ рядом с data/ (деплой v0.51.12: каталог не читался) + тест резолва",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T09:51:38Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/50ceab83725f23e5e3b8a398d868a5c320085ef7",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "d1a2f54",
+     "message": "Merge pull request #429 from bestdeejay-design/feat/dashboard-catalog",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T09:37:17Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/d1a2f54f86c3855f40ac9274782d6b05efa9bd8c",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "94d2f2a",
+     "message": "test(catalog): сабпроцесс-тест 401 — skip при недоступном python в изолированной среде раннера",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T09:27:54Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/94d2f2a5c3813f317c57e43f1e90d8ae3da7b207",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "3109069",
+     "message": "feat(panel): витрина «Каталог базы» /dashboard/catalog (задание владельца 28.12)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T09:01:21Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/310906934c901bc00dffd4c934f13efedd592bc2",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "42bad0a",
+     "message": "Merge pull request #427 from bestdeejay-design/fix/hash-index-permission-resilient",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T08:48:00Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/42bad0af962f331c29b280fdfade52fe90e461eb",
+     "repo": "bestdeejay-design/fonotext-server"
+    },
+    {
+     "sha": "f7dd528",
+     "message": "fix(admission): tolerate unreadable .hash-index/.dedup-index (инцидент 28.12)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T08:38:49Z",
+     "url": "https://github.com/bestdeejay-design/fonotext-server/commit/f7dd5286557eff7c4a10ae43328a82fd090b6ba7",
+     "repo": "bestdeejay-design/fonotext-server"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/lovii_docs",
+   "commits": 7,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "702e363",
+     "message": "docs: add B2B audit decomposition",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T11:54:01Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/702e363435e32651c1c55166ee9d2351a9578c70",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "eb4c399",
+     "message": "docs: add B2B cabinet functional+performance audit and verdict",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T11:46:17Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/eb4c399f367dd3673f2980f161776be740a4cc4a",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "29a144d",
+     "message": "docs: mark staging CI green for 3-cabinets batch PRs",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T10:40:13Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/29a144d7f019f362730dc992aecfd08a0df7e1ab",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "8dc4f64",
+     "message": "docs: add 3-cabinets delivery plan, closure map, no-error UX research/spec",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T09:56:33Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/8dc4f64324d748e40b25a867428b3c7c519f5e2e",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "b641e52",
+     "message": "docs: record courier/representative owner decisions 2026-12-27",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T08:43:15Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/b641e52bb56158dbdef9d16f61c36a094f99e746",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "eb0dab7",
+     "message": "docs: add MSP N8 status matrix and N10 product visibility deep dives",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T08:08:27Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/eb0dab7260cf4da4d64abda0aef465c0a35ce5c6",
+     "repo": "bestdeejay-design/lovii_docs"
+    },
+    {
+     "sha": "5e6b6ab",
+     "message": "docs: update MSP specs by owner decisions (N1 deferred, N2 bank-flow blocker, N7 staging-only)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T08:06:20Z",
+     "url": "https://github.com/bestdeejay-design/lovii_docs/commit/5e6b6ab3ddbce965f97d2b26c4769f0035459eac",
+     "repo": "bestdeejay-design/lovii_docs"
+    }
+   ]
+  },
+  {
+   "name": "lovii-tech/lovii-docs-internal",
+   "commits": 7,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "15fa9ff",
+     "message": "sync: внутренний контур 2026-12-28T11:55Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T11:55:01Z",
+     "url": "https://github.com/lovii-tech/lovii-docs-internal/commit/15fa9ffd4972aaa5cd77b8bb887b2a4b59ab9288",
+     "repo": "lovii-tech/lovii-docs-internal"
+    },
+    {
+     "sha": "d9b01c4",
+     "message": "sync: внутренний контур 2026-12-28T11:47Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T11:47:04Z",
+     "url": "https://github.com/lovii-tech/lovii-docs-internal/commit/d9b01c424c21d0dcbcd896eccf152fa404784f34",
+     "repo": "lovii-tech/lovii-docs-internal"
+    },
+    {
+     "sha": "7661ebc",
+     "message": "sync: внутренний контур 2026-12-28T10:41Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T10:41:16Z",
+     "url": "https://github.com/lovii-tech/lovii-docs-internal/commit/7661ebccbe401fd48ccc79fc2619f8fa7b4b921b",
+     "repo": "lovii-tech/lovii-docs-internal"
+    },
+    {
+     "sha": "ee395fd",
+     "message": "sync: внутренний контур 2026-12-28T09:57Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T09:57:25Z",
+     "url": "https://github.com/lovii-tech/lovii-docs-internal/commit/ee395fd155d730bf94b76f5580208591bd4fdef3",
+     "repo": "lovii-tech/lovii-docs-internal"
+    },
+    {
+     "sha": "3d30f7f",
+     "message": "sync: внутренний контур 2026-12-28T08:44Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T08:44:15Z",
+     "url": "https://github.com/lovii-tech/lovii-docs-internal/commit/3d30f7fe1cc731880b9d860a45336e2f71ba7550",
+     "repo": "lovii-tech/lovii-docs-internal"
+    },
+    {
+     "sha": "cb445e9",
+     "message": "sync: внутренний контур 2026-12-28T08:09Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T08:09:16Z",
+     "url": "https://github.com/lovii-tech/lovii-docs-internal/commit/cb445e9e9f34dd0a1e8b32ec77119c56f8fec3e5",
+     "repo": "lovii-tech/lovii-docs-internal"
+    },
+    {
+     "sha": "135de6f",
+     "message": "sync: внутренний контур 2026-12-28T08:07Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T08:07:16Z",
+     "url": "https://github.com/lovii-tech/lovii-docs-internal/commit/135de6f18ea4c53d7f2425b0f5c6f3a77cffe6ed",
+     "repo": "lovii-tech/lovii-docs-internal"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/agent-hub",
+   "commits": 5,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "00d3c4e",
+     "message": "chore(board): обновление 2026-12-29T03:24Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-29T03:24:46Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/00d3c4e19eb515bcdb00beb7a2727319f86f10ff",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "9b051a7",
+     "message": "chore(board): обновление 2026-12-28T20:58Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T20:58:13Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/9b051a7ef258a9c90130ffc813e69876f99ca41a",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "7038dcb",
+     "message": "chore(board): обновление 2026-12-28T10:28Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T10:28:42Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/7038dcbe82c753128075b756b2738892bdfa03fd",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "3d899ae",
+     "message": "chore(board): обновление 2026-12-28T02:41Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T02:41:02Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/3d899aea758b794b09cf37bd6aaeaf4a5147d568",
+     "repo": "bestdeejay-design/agent-hub"
+    },
+    {
+     "sha": "2240a29",
+     "message": "chore(board): обновление 2026-12-27T23:00Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-27T23:00:10Z",
+     "url": "https://github.com/bestdeejay-design/agent-hub/commit/2240a29c18ffca6340f4ebe0b97ca67ca47bd5f2",
+     "repo": "bestdeejay-design/agent-hub"
+    }
+   ]
+  },
+  {
+   "name": "bestdeejay-design/repo-catalog",
+   "commits": 2,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 0,
+   "pr_merged": 0,
+   "commit_list": [
+    {
+     "sha": "2de208d",
+     "message": "chore(board): пересборка 2026-12-28T16:46Z",
+     "author": "github-actions[bot]",
+     "date": "2026-12-28T16:46:33Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/2de208db395365bfaf348b5f0406c69753614db6",
+     "repo": "bestdeejay-design/repo-catalog"
+    },
+    {
+     "sha": "8e5d1e5",
+     "message": "reports: 2026-12-27 (Actions)",
+     "author": "bestdeejay-design",
+     "date": "2026-12-28T11:15:36Z",
+     "url": "https://github.com/bestdeejay-design/repo-catalog/commit/8e5d1e5a363ef6cd8539b5d45e53f9ef9527bb94",
+     "repo": "bestdeejay-design/repo-catalog"
+    }
+   ]
+  },
+  {
+   "name": "lovii-tech/lovii-app",
+   "commits": 0,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 1,
+   "pr_merged": 1,
+   "commit_list": []
+  },
+  {
+   "name": "lovii-tech/lovii-b2b",
+   "commits": 0,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 2,
+   "pr_merged": 0,
+   "commit_list": []
+  },
+  {
+   "name": "lovii-tech/lovii-cabinets",
+   "commits": 0,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 1,
+   "pr_merged": 1,
+   "commit_list": []
+  },
+  {
+   "name": "lovii-tech/lovii-core",
+   "commits": 0,
+   "issue_new": 0,
+   "issue_closed": 0,
+   "pr_open": 1,
+   "pr_merged": 1,
+   "commit_list": []
+  }
+ ],
+ "issues_outside_boards": [],
+ "attention": [
+  "**Дрон-техник (worker) переводится на ветку грейдов ТЕХНИКИ: урон + бро…** — в работе, но без движения 49 дн. (Alien Cosmic — задачи, [#14](https://github.com/bestdeejay-design/ace/issues/14))",
+  "**Рост строений (22-building-growth): уровни I–XX видны на арте — КЦ Ге…** — в работе, но без движения 49 дн. (Alien Cosmic — задачи, [#12](https://github.com/bestdeejay-design/ace/issues/12))",
+  "**UI-аудит по матрице вьюпортов (вкл. фолды) + FIX: двойной таймер трев…** — в работе, но без движения 49 дн. (Alien Cosmic — задачи, [#29](https://github.com/bestdeejay-design/ace/issues/29))",
+  "**Интеграция pixelfx «беру всё»: эффекты слоем, фазы Ф0–Ф3, сборка на с…** — в работе, но без движения 49 дн. (Alien Cosmic — задачи, [#52](https://github.com/bestdeejay-design/ace/issues/52))",
+  "**PixelFX Ф1+Ф2+Ф3: все 31 эффект матрицы в игре (одна поставка, слово …** — в работе, но без движения 48 дн. (Alien Cosmic — задачи, [#54](https://github.com/bestdeejay-design/ace/issues/54))",
+  "**[Аудит] Полный аудит платформы 05.11 — код×4, сервер, стенды, интегра…** — в работе, но без движения 25 дн. (LOVII Audit — Канбан, [#37](https://github.com/lovii-tech/lovii-core/issues/37))",
+  "**Полигон воркфлоу** — доска пуста (`bestdeejay-design/5`)"
+ ],
+ "local_debt": null
+}
